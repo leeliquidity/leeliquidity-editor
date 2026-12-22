@@ -22,6 +22,9 @@ Install a group with `install_skills.py --groups NAME`. Repo, tested commit and 
 | Script and sales copy | `coreyhaines31__copywriting`, `coreyhaines31__marketing-psychology`, `humanizer` |
 | Sharpen the plan | `grilling`, `brainstorming` |
 | Research | `research`, `last30days` |
+| Launch film, product update or ad made from motion design | `cinetic-studio`; `cinetic` for its ready-made Remotion parts |
+| Match a reference as closely as possible over many rounds | `cook` |
+| A long job that must not come back half done | `unlazy` |
 | Product or website promo | `brag`, `Barty-Bart__explainer-high-energy` |
 | Find a skill for something new | `find-skills` |
 | Prompt for an AI video model | `video-prompting`, `fal-prompting`, `smixs__video` |
@@ -45,15 +48,22 @@ Watch a reference, take it apart, rebuild its style.
 
 `copy-video-style`, `rea-video`, `reverse-any-video`, `watch`, `style-sampling`
 
-## brain (9)
+## brain (11)
 Interview, research, hand work to agents, check before claiming done.
 
-`grilling`, `grill-me`, `handoff`, `to-questionnaire`, `writing-for-agents`, `research`, `brainstorming`, `dispatching-parallel-agents`, `verification-before-completion`
+`grilling`, `grill-me`, `handoff`, `to-questionnaire`, `writing-for-agents`, `research`, `brainstorming`, `dispatching-parallel-agents`, `verification-before-completion`, `cook`, `unlazy`
 
-## motion (48)
+- `cook` is built to run for hours with many helpers and not ask questions on the way. That uses up the person's Claude allowance quickly, so agree a time limit first. **The yes before any spending, publishing or full render still applies during a run.**
+- `unlazy` writes down what "done" means and checks it with commands. Read a check before approving it. Its optional hook changes Claude Code's settings: leave it off unless the person asks.
+
+## motion (50)
 Animated graphics, explainers, product and launch videos, shorts.
 
-`Barty-Bart__explainer-default`, `Barty-Bart__explainer-engaging`, `Barty-Bart__explainer-high-energy`, `Barty-Bart__motion-broll`, `Barty-Bart__object-separation`, `Barty-Bart__sound-effects`, `brag`, `brag-slim`, `cinematic-camera`, `diagram-design`, `earshot`, `gsap-core`, `gsap-frameworks`, `gsap-performance`, `gsap-plugins`, `gsap-react`, `gsap-scrolltrigger`, `gsap-timeline`, `gsap-utils`, `iart-ai__animated-infographic`, `iart-ai__animation-principles`, `iart-ai__chart-animation`, `iart-ai__explainer-video`, `iart-ai__javascript-animation`, `iart-ai__lower-thirds`, `iart-ai__motion-art-direction`, `iart-ai__remotion-video`, `iart-ai__repo-launch-video`, `iart-ai__talking-head-b-roll`, `impeccable`, `liamrjohnston-ave__article-highlights`, `remotion-elements`, `remotion-interactivity`, `remotion-license`, `remotion-maps`, `remotion-multimedia`, `remotion-saas`, `remotion-studio`, `remotion-upgrade`, `shorts`, `shotlist`, `taste-skill`, `terminal-inserts`, `video-shotcraft`, `hyperframes-registry`, `liamrjohnston__article-highlights`, `liamrjohnston__motion-graphics`, `media-use`
+`Barty-Bart__explainer-default`, `Barty-Bart__explainer-engaging`, `Barty-Bart__explainer-high-energy`, `Barty-Bart__motion-broll`, `Barty-Bart__object-separation`, `Barty-Bart__sound-effects`, `brag`, `brag-slim`, `cinematic-camera`, `diagram-design`, `earshot`, `gsap-core`, `gsap-frameworks`, `gsap-performance`, `gsap-plugins`, `gsap-react`, `gsap-scrolltrigger`, `gsap-timeline`, `gsap-utils`, `iart-ai__animated-infographic`, `iart-ai__animation-principles`, `iart-ai__chart-animation`, `iart-ai__explainer-video`, `iart-ai__javascript-animation`, `iart-ai__lower-thirds`, `iart-ai__motion-art-direction`, `iart-ai__remotion-video`, `iart-ai__repo-launch-video`, `iart-ai__talking-head-b-roll`, `impeccable`, `liamrjohnston-ave__article-highlights`, `remotion-elements`, `remotion-interactivity`, `remotion-license`, `remotion-maps`, `remotion-multimedia`, `remotion-saas`, `remotion-studio`, `remotion-upgrade`, `shorts`, `shotlist`, `taste-skill`, `terminal-inserts`, `video-shotcraft`, `hyperframes-registry`, `liamrjohnston__article-highlights`, `liamrjohnston__motion-graphics`, `media-use`, `cinetic-studio`, `cinetic`
+
+- `cinetic-studio`: two of its text-effect scripts (`kinetic.py`, `lettering.py`) need two free packages: `skia-python` and `uharfbuzz`.
+- `cinetic-studio` lists outside music, each track with its own licence and credit line. Check the licence allows the use, and add the credit.
+- `cinetic` includes other companies' logos. Show one only when the person really uses or has the right to show that brand.
 
 ## heygen (3)
 Avatars, presenter videos, translation.

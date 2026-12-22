@@ -60,6 +60,8 @@ Two more posts were sent but were already removed or private: DcLf0V_sO6A, DcpLu
 
 **Harshit Nagvanvats, "Train your Claude to edit AI avatar reels"** (free guide, sent to people who comment TRAIN on the "First 3 Seconds" reel): the workflow behind `avatar-reels.md`, retold in our own words. Get the original from the author.
 
+**Leonxlnx on GitHub:** eight skills here come from this maker: `cinetic-studio`, `cinetic`, `cook`, `unlazy`, `earshot`, `real-sound`, `taste-skill`, `taste-copywriting`, all MIT. The profile's other projects are mostly browser games, demo films and Windows apps. Left out on purpose: `imagegen-skills` (makes web page pictures, needs an image generator), `copy-taste` (its writing guide is now part of `taste-skill`), and `motion-recreation` (no licence to reuse it).
+
 ## Pages and guides
 | Resource | What for |
 |---|---|

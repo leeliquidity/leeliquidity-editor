@@ -1566,6 +1566,42 @@
    "license": "MIT",
    "group": "higgsfield",
    "kind": "skill"
+  },
+  {
+   "name": "cinetic-studio",
+   "repo": "Leonxlnx/cinetic",
+   "commit": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+   "path": "skills/cinetic-studio",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "cinetic",
+   "repo": "Leonxlnx/cinetic",
+   "commit": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+   "path": "skills/cinetic",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "cook",
+   "repo": "Leonxlnx/cook",
+   "commit": "5e321f1b03a1154ea7a09576ee654ed05514bbe2",
+   "path": ".",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "unlazy",
+   "repo": "Leonxlnx/unlazy",
+   "commit": "3abcc662f80b8b16cb98aad7a8aaeec50b978ad4",
+   "path": ".",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
   }
  ]
 }

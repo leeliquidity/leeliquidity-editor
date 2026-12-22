@@ -38,7 +38,7 @@ Start a new chat and say **"edit my video"**. It walks you through the rest.
 - Rendering needs Claude Code. The normal chat can do the interview, plan and prompts.
 
 ## Good to know
-- Around 175 companion skills can be downloaded from their original makers' pages. Each keeps its own licence.
+- Around 180 companion skills can be downloaded from their original makers' pages. Each keeps its own licence.
 - Graphics are drawn with Remotion, which bigger companies need a paid licence for.
 - Lessons it saves stay on your computer, unless you put that folder in a synced one.
 - Only use faces, voices and client results you have permission to use.
