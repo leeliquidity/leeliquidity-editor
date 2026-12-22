@@ -4,6 +4,8 @@ Automatic: `probe.py FILE --for APP` (colour, frame rate, bitrate and size again
 
 Do it in two passes, because mixing them hides problems: first the **graphics** (plays twice, flashes by, text late, pops in, overlaps), then the **person** (face covered, repeated word, lips off, head cropped).
 
+The platform's row in `platforms.md` "Safeguards by platform" is met, for every platform they named.
+
 By eye, on the sheet and on stills at every new graphic:
 - [ ] First frame would stop a stranger
 - [ ] Captions clear of face, mouth, logos and graphics, all the way through

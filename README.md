@@ -10,7 +10,7 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - Videos without recording, with ElevenLabs and HeyGen
 - A review page where you type notes on each scene
 - A guided first-time setup, and a tip to switch to voice so you can talk through changes
-- Sizes, safe areas and export settings for each app, plus a check for phone-footage faults
+- Asks which platform each video is for and sets the safeguards: size, safe areas, length, music and export settings, plus a check for phone-footage faults
 - A guide to AI-generated video: which tool, prompts, order of work, cost
 - A skill finder that looks for a new skill when a job needs one
 - Works with other agents for research and a second opinion, and gets smarter after every round of feedback

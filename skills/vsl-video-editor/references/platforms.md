@@ -5,6 +5,7 @@ Read this at the storyboard step and again before delivery.
 **How far to trust the numbers.** They were gathered in December 2026 from search summaries of the platforms' pages and of guides that quote them. Most could not be opened and confirmed on the official page, and platforms change them often. Use them as defaults. Before a paid campaign, or when a number decides something, open the platform's own page or its upload screen and check.
 
 ## Contents
+0. Safeguards by platform
 1. Safe areas for text
 2. One master file
 3. Per app: Reels, TikTok, Shorts
@@ -15,6 +16,28 @@ Read this at the storyboard step and again before delivery.
 8. Music that is allowed
 9. What to hand over with the video
 10. Numbers to read after posting
+
+## 0. Safeguards by platform
+
+Ask which platform before every video, then switch on its row. "Check" is run on the finished file. Tell the person in a line or two what you set.
+
+| Platform | Shape and words | Length | Music | Check |
+|---|---|---|---|---|
+| Instagram, Facebook Reels | 9:16, words clear of the top 15%, bottom 35%, 6% each side | up to 3 min to reach strangers | business account: no chart songs | `probe.py FILE --for reels` |
+| TikTok | 9:16, words inside the shared box in section 1 | no stated cap; keep to the idea | business account: its commercial library only | `probe.py FILE --for tiktok` |
+| YouTube Shorts | 9:16, words inside the shared box | up to 3 min | over 1 min: nothing with a copyright claim | `probe.py FILE --for shorts` |
+| YouTube long | 16:9, words in the middle 90% | as long as it is useful; last 5 to 20 s clean | nothing with a copyright claim | `probe.py FILE --for youtube` |
+| Sales page | usually 16:9, nothing vital under the centre play button | whole script | licensed or built-in | opening makes sense on mute |
+| Email | still or short silent GIF that links out | 3 to 5 s | none | opens in a browser |
+
+**Every platform:** no watermark from another app; text easy to read on the brightest frame; nothing flashing more than three times a second; the AI label switched on when a realistic avatar, cloned voice or generated scene is used.
+
+**Paid ads, on top of that.** These are common reasons an ad is refused. If one applies, say so and offer a rewrite; the person decides.
+- **Meta:** lines that point at the viewer's own health, money trouble, age or similar ("are you broke?"). Talk about the product instead.
+- **Meta and TikTok:** body before-and-after pictures, and promised results in a set time.
+- **Google and YouTube:** guaranteed earnings, or a public figure endorsing something through AI.
+- **Any:** a big customer result needs proof on file, and a paid or gifted speaker is said to be one.
+- An ad with a legal line: keep the bottom 40% clear.
 
 ## 1. Safe areas for text (9:16)
 

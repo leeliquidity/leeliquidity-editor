@@ -30,7 +30,7 @@ Go through every group, in detail: this is the one time they hear all of it. One
 >
 > **I show you before I build.** A storyboard, then a short test, then the full video. You get a review page where you type a note on any scene, and I change only what you asked for.
 >
-> **I get it ready to post.** The right size and safe area for each app so buttons never cover your words, a caption file, a cover, post text, YouTube chapters, and a check for the phone-footage faults that make uploads look grey. After it is posted, send me the retention graph and I'll tell you what to change next time.
+> **I get it ready to post.** I ask which platform it's for before every video and set the safeguards for it: the right size and safe area for each app so buttons never cover your words, a caption file, a cover, post text, YouTube chapters, a heads-up on things that get ads refused, and a check for the phone-footage faults that make uploads look grey. After it is posted, send me the retention graph and I'll tell you what to change next time.
 >
 > **I turn one video into many.** A long video into shorts, one body with three to five different hooks to test, the same five seconds in several styles so you can pick, and other languages with translation and dubbing.
 >
