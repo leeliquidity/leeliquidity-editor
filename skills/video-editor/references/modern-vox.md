@@ -84,9 +84,9 @@ Stills of the 14 second example, plus every kind of item, tall and wide, on a dr
 Exact prompt: *(empty until it arrives)*
 The 27 other effects: *(empty until they arrive)*
 
-Nothing in this file comes from that prompt. Do not write, guess or reconstruct the prompt or the effects. When Jadon pastes the message:
+Nothing in this file comes from that prompt. Do not write, guess or reconstruct the prompt or the effects. When the owner pastes the message:
 - [ ] Keep it word for word, unchanged, and separate from our own version above.
 - [ ] Save it privately first, and read it before running anything in it.
 - [ ] Check whether they allow sharing it. This repository is public: without their permission, write down what was learned and link to them, and do not paste it.
 - [ ] Compare it with this look and note what to improve.
-- [ ] List the other effects by their real names, and build only the ones Jadon picks.
+- [ ] List the other effects by their real names, and build only the ones the owner picks.

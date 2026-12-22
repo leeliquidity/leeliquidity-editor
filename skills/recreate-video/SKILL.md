@@ -9,6 +9,13 @@ description: Recreates the style of any reference video, shot by shot, for the p
 
 **Say this:** "Recreate this style: [up to 5 links]. My story is [one short story]. The object is [one clear object]."
 
+**Is one of the three missing or loose?** Help them prompt it: say what you think they mean, show the finished prompt with your guesses marked, name the other likely meaning if there is one, and ask only for the missing detail, one round. Usually that is the surprise at the end of the story, or the object. Full method: the `prompt-help` skill. Also ask where it will be posted, if they did not say.
+- *Links:* three to five from one creator is best. None? Offer numbers 1 to 4 in `references/example-3d-shorts.md`.
+- *Story:* one thing that happens, with a surprise. "Most people think ___, but really ___" gets them there.
+- *Object:* one thing you could point at. "Trust" is not an object; "a contract" is. Two objects means two videos.
+
+"Go" starts the study. It is not a yes to any gate below.
+
 Read `references/sop.md` before starting; it is the exact procedure. The shape of it:
 
 1. **Intake.** Links, story, object.

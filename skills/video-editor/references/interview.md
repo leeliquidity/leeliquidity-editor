@@ -15,7 +15,7 @@ Ask in rounds, never one giant form. Number the questions, give your recommended
 > 7. Send me any footage, B-roll, screenshots, photos, logos or music you want in this one. Rough phone clips are fine. Nothing to send? Say so and I'll list what I need.
 > 8. Hop on a voice message and explain how you want it edited. Where should it hit hard? What do you hate in other people's edits?
 
-If they only sent a script or a file, still ask 1, 2, 6, 7 and 8 before editing.
+If they only sent a script or a file, still ask 1, 2, 6, 7 and 8 before editing. If they sent a clear request, or finished a prompt with you (`prompt-help.md`), ask only what it leaves open, at most four in one message. The platform can be a stated guess and "send anything you want in it" half a line. Small changes to a video in progress get no questions.
 
 **The platform is asked before every video**, including for returning clients and small jobs, because the last one may have gone somewhere else. Once they answer, turn on that platform's safeguards (`platforms.md`, "Safeguards by platform") and tell them in one or two lines what you set. Several platforms: use the strictest of each, and export one version per shape. "Not sure yet": use the box that clears all three apps and ask again before export.
 
