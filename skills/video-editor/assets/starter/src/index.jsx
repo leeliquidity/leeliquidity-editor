@@ -5,6 +5,7 @@ import {registerRoot, Composition, AbsoluteFill, OffthreadVideo, Img, staticFile
 import EDIT from './edit.json';
 import S from './style.json';
 import WORDS from './words.json';
+import {Board, isSplit, faceBox, pct} from './board.jsx';
 
 const fontWait = S.fontFile ? delayRender('font') : null;
 if (S.fontFile) new FontFace('EditFont', `url(${staticFile(S.fontFile)})`).load().then((f) => {document.fonts.add(f); continueRender(fontWait);});
@@ -21,13 +22,15 @@ const enter = (p) => ({
 }[S.motion.type] || {});
 
 // ---- speaker: slow push on each shot, focus keeps the face where the captions are not
-const Face = ({T}) => {
+const Face = ({T, split}) => {
+  const {width, height} = useVideoConfig();
   const L = EDIT.shots?.length ? EDIT.shots : [{from: 0, zoom: 1, x: 50, y: 35}];
   let i = 0;
   while (i < L.length - 1 && T >= L[i + 1].from) i++;
   const s = L[i], end = L[i + 1]?.from ?? EDIT.duration;
   const z = (s.zoom ?? 1) + S.motion.push * cl((T - s.from) / Math.max(1.5, end - s.from));
-  return <AbsoluteFill style={{overflow: 'hidden', background: S.bg}}>{EDIT.video ? <OffthreadVideo muted src={staticFile(EDIT.video)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${s.x ?? 50}% ${s.y ?? 35}%`, transform: `scale(${z})`, transformOrigin: `${s.x ?? 50}% ${s.y ?? 35}%`, filter: S.grade}} /> : null}</AbsoluteFill>;
+  const x = split?.faceX ?? s.x ?? 50, y = split?.faceY ?? s.y ?? 35, zoom = split?.faceZoom ? split.faceZoom + z - (s.zoom ?? 1) : z; // on a split board the speaker keeps to their own half
+  return <div style={{position: 'absolute', ...pct(faceBox(split, height > width)), overflow: 'hidden', background: S.bg}}>{EDIT.video ? <OffthreadVideo muted src={staticFile(EDIT.video)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${x}% ${y}%`, transform: `scale(${zoom})`, transformOrigin: `${x}% ${y}%`, filter: S.grade}} /> : null}</div>;
 };
 
 // ---- captions: 2-3 words, broken at pauses and punctuation, one highlighted word
@@ -54,10 +57,12 @@ const Captions = ({T}) => {
   const q = LINES.find((x) => T >= x.a && T < x.b);
   const late = q && EDIT.scenes.some((s) => s.captions === false && q.a >= s.from && q.a < s.to); // a line that began under a caption-free scene does not pop up as it ends
   if (!q || g || late || S.captions.show === false) return null;
-  const C = S.captions, up = C.upper ? 'uppercase' : 'none';
+  const board = EDIT.scenes.find((s) => s.type === 'board' && T >= s.from && T < s.to), split = isSplit(board), tall = height > width;
+  // on a board the words turn to the accent colour: along the seam when split, above the board when full
+  const C = board ? {...S.captions, size: S.captions.boardSize ?? S.captions.size, color: S.captions.boardColor || S.accent, hitColor: S.captions.boardColor || S.accent, hitBox: null, box: null, shadow: 'none', x: 0, align: 'center', anyY: true, width: split && !tall ? 50 : 100, y: board.captionY ?? (split ? (tall ? 45.6 : 90) : 12)} : S.captions, up = C.upper ? 'uppercase' : 'none';
   const text = q.l.map((w) => w[0]).join(' ');
-  const size = Math.min((C.size * height) / 1080, (width * 0.86) / (text.length * (C.upper ? 0.66 : 0.56)));
-  return <div style={{position: 'absolute', left: `${C.x ?? 0}%`, width: `${C.width ?? 100}%`, top: `${height > width && !C.anyY ? Math.min(C.y, 60) : C.y}%`, textAlign: C.align || 'center', fontFamily: FONT, fontWeight: C.weight, fontSize: size, lineHeight: 1.1, letterSpacing: '-.02em', textTransform: up, color: C.color, textShadow: C.shadow}}>
+  const size = Math.min((((!tall && C.wideSize) || C.size) * height) / 1080, (width * 0.86 * (split && !tall ? 0.5 : 1)) / (text.length * (C.upper ? 0.66 : 0.56)));
+  return <div style={{position: 'absolute', left: `${C.x ?? 0}%`, width: `${C.width ?? 100}%`, top: `${height > width && !C.anyY ? Math.min(C.y, 60) : (!tall && !board && C.wideY) || C.y}%`, textAlign: C.align || 'center', fontFamily: FONT, fontWeight: C.weight, fontSize: size, lineHeight: 1.1, letterSpacing: '-.02em', textTransform: up, color: C.color, textShadow: C.shadow}}>
     <span style={{display: 'inline-block', padding: C.box ? '.12em .35em' : 0, background: C.box || 'none', borderRadius: '.22em'}}>
       {q.l.map(([w, a], i) => {
         const hit = strong.has(bare(w)), p = C.wordByWord ? inn(T, a - 0.03, 0.12) : inn(T, q.a - 0.03, 0.12);
@@ -120,15 +125,15 @@ const Slider = ({T, s}) => <Place s={s}>{(k, w) => { // from one number to anoth
   const q = OUT(cl((T - (s.at ?? s.from + 0.3)) / (s.count ?? 1.3))), lo = s.min ?? 0, hi = s.max ?? Math.max(s.start, s.end) * 1.15, v = s.start + (s.end - s.start) * q, x = (100 * (v - lo)) / (hi - lo);
   return <Panel style={{...enter(inn(T, s.from)), width: w, boxSizing: 'border-box', padding: 48 * k}}><Head s={s} k={k} /><div style={{fontSize: Math.min(170, 900 / Math.max(num(s, s.end).length, num(s, s.start).length)) * k, fontWeight: 800, letterSpacing: '-.05em', lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>{num(s, v)}</div>{s.label ? <div style={{fontSize: 42 * k, fontWeight: 600, marginTop: 12 * k, opacity: 0.8}}>{s.label}</div> : null}<div style={{position: 'relative', height: 20 * k, borderRadius: 10 * k, margin: `${46 * k}px ${22 * k}px ${16 * k}px`, background: S.track || 'rgba(128,128,128,.22)'}}><div style={{width: `${x}%`, height: '100%', borderRadius: 10 * k, background: S.accent}} /><div style={{position: 'absolute', left: `${x}%`, top: '50%', width: 52 * k, height: 52 * k, marginLeft: -26 * k, marginTop: -26 * k, borderRadius: '50%', background: '#fff', border: `${9 * k}px solid ${S.accent}`, boxSizing: 'border-box', boxShadow: '0 6px 18px rgba(0,0,0,.35)'}} /></div></Panel>;
 }}</Place>;
-const KIND = {big: Big, side: Side, count: Count, list: List, image: Shot, clip: Clip, phrase: Phrase, bars: Bars, meter: Meter, slider: Slider};
+const KIND = {big: Big, side: Side, count: Count, list: List, image: Shot, clip: Clip, phrase: Phrase, bars: Bars, meter: Meter, slider: Slider, board: Board};
 
 const Scene = ({T, s}) => {
   const K = KIND[s.type], W = S.motion.wipe, a = OUT(cl((T - s.from) / W)), z = OUT(cl((T - s.to + W) / W));
-  const move = s.from <= 0 && T < W ? 0 : 100 * (1 - a), cover = s.over ? 'transparent' : S.sceneBg;
-  return <AbsoluteFill style={{background: cover, fontFamily: FONT, opacity: s.over ? Math.min(s.from > 0 ? a : 1, 1 - z) : 1, transform: s.over || S.motion.cut === 'hard' ? 'none' : `translateX(${move - 100 * z}%)`, overflow: 'hidden'}}><K T={T} s={s} /></AbsoluteFill>;
+  const move = s.from <= 0 && T < W ? 0 : 100 * (1 - a), split = isSplit(s), cover = s.over || split ? 'transparent' : S.sceneBg;
+  return <AbsoluteFill style={{background: cover, fontFamily: FONT, opacity: s.over ? Math.min(s.from > 0 ? a : 1, 1 - z) : 1, transform: s.over || split || S.motion.cut === 'hard' ? 'none' : `translateX(${move - 100 * z}%)`, overflow: 'hidden'}}><K T={T} s={s} /></AbsoluteFill>;
 };
 const Edit = () => {
-  const T = useT();
-  return <AbsoluteFill style={{background: S.bg}}><Face T={T} />{EDIT.scenes.filter((s) => T >= s.from && T < s.to).map((s, i) => <Scene key={s.from + s.type + i} T={T} s={s} />)}<Captions T={T} /></AbsoluteFill>;
+  const T = useT(), split = EDIT.scenes.find((s) => isSplit(s) && T >= s.from && T < s.to);
+  return <AbsoluteFill style={{background: S.bg}}><Face T={T} split={split} />{EDIT.scenes.filter((s) => T >= s.from && T < s.to).map((s, i) => <Scene key={s.from + s.type + i} T={T} s={s} />)}<Captions T={T} /></AbsoluteFill>;
 };
 registerRoot(() => <Composition id="Edit" component={Edit} width={EDIT.width} height={EDIT.height} fps={EDIT.fps} durationInFrames={Math.round(EDIT.duration * EDIT.fps)} />);

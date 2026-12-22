@@ -59,6 +59,8 @@ cd ~/.claude/skills/shorts/remotion && npm ci
 Run its Python scripts with `~/.shorts-skill/bin/python`. Check with `bash scripts/preflight.sh VIDEO`, which should say `"pass": true`. Pass `--model base.en` or `small` to `transcribe.py`; the default is a download of about 3 GB.
 
 ## Higgsfield Editorial Motion Graphics
+**Asked for "Modern Vox" or Vox-style graphics on their own talking video?** That is built in and free: `modern-vox.md`. Use this connector only for a new faceless video with a generated voice and pictures.
+
 Making anything here costs credits. Get the price, say it, wait for a yes to that item.
 
 **The connector is the way to this look.** In the Claude app: Customize, Connectors, +, Add custom connector, name `Higgsfield`, address `https://mcp.higgsfield.ai/mcp`, Add, then sign in. In Claude Code:

@@ -28,6 +28,7 @@ Install a group with `install_skills.py --groups NAME`. Repo, tested commit and 
 | Plan an AI film shot by shot | `storyboard-previsualization`, `cinematic-director`, `shortfilm-prompt` |
 | YouTube script, chapters, title, retention | `yt-script`, `long-form-youtube`, `yt-chapters`, `yt-package`, `yt-retention` |
 | Loudness, reframe, captions from an SRT, export | `ffmpeg-skill` |
+| "Modern Vox" or Vox-style graphics over the person's own video | built in and free, `modern-vox.md` |
 | Faceless editorial motion graphics | Higgsfield connector, uses credits, `video-tools.md` |
 | Podcast or long video into clips | `shorts`, `clipify` |
 | Ad and UGC scripts | `coreyhaines31__ad-creative`, `ugc-scriptwriter` |

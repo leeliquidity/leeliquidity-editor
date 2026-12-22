@@ -1,0 +1,46 @@
+{
+ "name": "Modern Vox",
+ "look": "Pale grid-paper board above the speaker, cut-outs and charts that build up, heavy condensed headlines with one slanted serif word, burnt-orange words along the seam",
+ "font": "'BoardSans','Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "leadFont": "'Instrument Serif',Georgia,serif",
+ "bg": "#0d0b09",
+ "sceneBg": "#f1f1f1",
+ "ink": "#141311",
+ "accent": "#b7432a",
+ "marker": "#f2c14e",
+ "panel": "#ffffff",
+ "track": "#dedad0",
+ "radius": 24,
+ "shadow": "0 16px 40px rgba(0,0,0,.14)",
+ "grade": "contrast(1.05)",
+ "board": {
+  "canvas": "#f1f1f1",
+  "grid": "#e2e2e2",
+  "cell": 72,
+  "paper": "#e5dfcf",
+  "disc": "#1f4fc4"
+ },
+ "motion": {
+  "type": "rise",
+  "in": 0.24,
+  "push": 0.05,
+  "wipe": 0.2,
+  "cut": "hard"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 42,
+  "boardSize": 38,
+  "y": 54,
+  "weight": 800,
+  "color": "#ffffff",
+  "hitColor": "#ffffff",
+  "boardColor": "#b7432a",
+  "shadow": "0 3px 16px rgba(0,0,0,.6)",
+  "wordByWord": false,
+  "wideY": 82,
+  "wideSize": 60
+ }
+}

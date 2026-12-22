@@ -1,0 +1,26 @@
+{
+  "video": "", "width": 1080, "height": 1920, "fps": 30, "duration": 14,
+  "highlight": [],
+  "shots": [{"from": 0, "zoom": 1, "x": 50, "y": 35}, {"from": 6.4, "zoom": 1.08, "x": 50, "y": 35}],
+  "scenes": [
+    {"type": "board", "from": 1.2, "to": 3.9, "why": "names the old way", "faceY": 30, "hits": [1.3, 2.0, 2.7], "items": [
+      {"kind": "tag", "at": 1.25, "text": "THE OLD WAY", "anchor": "left", "x": 7, "y": 14},
+      {"kind": "headline", "at": 1.3, "lines": ["Hours in", "the edit"], "serif": "alone.", "anchor": "left", "x": 7, "y": 43, "w": 46, "size": 118},
+      {"kind": "photo", "at": 2.0, "label": "YOUR PHOTO HERE", "x": 74, "y": 41, "w": 33, "rot": 3},
+      {"kind": "note", "at": 2.7, "text": "every single week", "arrow": "up", "x": 72, "y": 78, "rot": -3}]},
+    {"type": "board", "from": 3.9, "to": 6.4, "why": "compares the time", "faceY": 30, "hits": [4.0, 4.6], "items": [
+      {"kind": "headline", "at": 3.95, "lines": ["Time per"], "serif": "video", "anchor": "left", "x": 7, "y": 32, "w": 34, "size": 104},
+      {"kind": "bars", "at": 4.4, "x": 68, "y": 47, "w": 46, "suffix": "h", "source": "EXAMPLE: use your own numbers", "items": [{"label": "BEFORE", "value": 6}, {"label": "NOW", "value": 2, "accent": true}]},
+      {"kind": "chip", "at": 5.4, "text": "4 hours back", "accent": true, "anchor": "left", "x": 7, "y": 62}]},
+    {"type": "board", "from": 8.2, "to": 10.8, "why": "shows the one message it takes", "faceY": 30, "hits": [8.3, 9.9], "items": [
+      {"kind": "prompt", "at": 8.3, "text": "edit my video in the modern vox look", "x": 50, "y": 28, "w": 84},
+      {"kind": "card", "at": 9.4, "text": "Doing it by hand", "sub": "SIX STEPS", "strike": 9.9, "x": 29, "y": 57, "w": 41},
+      {"kind": "card", "at": 10.0, "text": "One message", "sub": "SAME LOOK", "dark": true, "x": 73, "y": 57, "w": 40}]},
+    {"type": "board", "from": 10.8, "to": 14, "layout": "full", "paper": "cream", "why": "the big picture, no face", "hits": [10.9, 11.6, 12.5], "items": [
+      {"kind": "tag", "at": 10.85, "text": "THE POINT", "anchor": "left", "x": 8, "y": 19},
+      {"kind": "headline", "at": 10.9, "lines": ["Make people"], "serif": "look twice.", "anchor": "left", "x": 8, "y": 31, "w": 78, "size": 180},
+      {"kind": "photo", "at": 11.5, "label": "YOUR PHOTO HERE", "x": 48, "y": 58, "w": 50, "ratio": 0.92, "rot": -2},
+      {"kind": "stamp", "at": 12.4, "text": "It works", "x": 78, "y": 71, "w": 21, "rot": -14},
+      {"kind": "note", "at": 12.8, "text": "keep it simple", "arrow": "up", "x": 32, "y": 79, "size": 64, "rot": -4}]}
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: video-editor
-description: Full video editor for sales videos (VSLs), YouTube and course videos, ads, Reels, Shorts and TikToks. Interviews the person, asks for reference videos and voice messages, copies any editing style or a batch of them, cuts dead silence, retakes and filler words, edits real footage, or makes the whole video without filming using HeyGen avatars or lip-sync, ElevenLabs voices and AI-generated clips. Includes guided setup, 160+ companion skills with a skill finder, helper agents, platform specs, quality checks, a video watcher, and a memory that learns from all feedback. Use whenever someone wants to edit, cut, caption, restyle, export or make a video, says "edit my VSL", "make it look like this reel", "I don't want to record", "make me an AI avatar", "turn my script into a video", "add captions, B-roll or music", "cut out the silence", "watch this video", "find a skill for this", "improve my system", or sends raw footage, a script or a reference link, even if they never say the word skill.
+description: Full video editor for sales videos (VSLs), YouTube and course videos, ads, Reels, Shorts and TikToks. Interviews the person, asks for reference videos and voice messages, copies any editing style or a batch of them, cuts dead silence, retakes and filler words, edits real footage, or makes the whole video without filming using HeyGen avatars or lip-sync, ElevenLabs voices and AI-generated clips. Includes guided setup, 160+ companion skills with a skill finder, helper agents, platform specs, quality checks, a video watcher, and a memory that learns from all feedback. Use whenever someone wants to edit, cut, caption, restyle, export or make a video, says "edit my VSL", "make it look like this reel", "I don't want to record", "make me an AI avatar", "turn my script into a video", "add captions, B-roll or music", "cut out the silence", "watch this video", "find a skill for this", "modern vox", "improve my system", or sends raw footage, a script or a reference link, even if they never say the word skill.
 ---
 
 # Video editor
@@ -90,7 +90,7 @@ python3 SKILL/scripts/watch.py LINK_OR_FILE --out PROJECT/study/NAME
 ```
 It makes frame sheets, before-and-after pictures of every cut, the words with times and the pace. Open the sheets. If the link refuses, ask for the file; never describe a video you could not watch.
 
-Then read `references/copy-a-style.md`. Every reference becomes a style card and a `style.json`. The edit and the style are separate files, so one edit can be shown in several styles. For a person who has no reference, show stills of the seven starter styles in `assets/styles/` on their own words and let them pick.
+Then read `references/copy-a-style.md`. Every reference becomes a style card and a `style.json`. The edit and the style are separate files, so one edit can be shown in several styles. For a person who has no reference, show stills of the eight starter styles in `assets/styles/` on their own words and let them pick.
 
 Copy how it is edited: pace, type, motion, layout, colour. Do not copy the creator's footage, art, words, logo or face.
 
@@ -125,7 +125,7 @@ python3 SKILL/scripts/mix.py VOICE_OR_VIDEO --edit PROJECT/src/edit.json --out m
 python3 SKILL/scripts/render.py PROJECT --from 0 --to 12 --out test-v1.mp4
 python3 SKILL/scripts/render.py PROJECT --audio mix.wav --out NAME-v1.mp4
 ```
-Show the short test first; for a video under about 20 seconds, stills are test enough. The starter has big words, counters, lists, screenshots, clips, and explainer scenes (key phrase, bars, ring meter, slider; fields in `references/looks.md`). Lines that carry the pitch deserve their own drawn scene: add a component to `src/index.jsx`. Never overwrite a source file or an earlier version.
+Show the short test first; for a video under about 20 seconds, stills are test enough. The starter has big words, counters, lists, screenshots, clips, and explainer scenes (key phrase, bars, ring meter, slider; fields in `references/looks.md`), and a paper board for the Modern Vox look (`references/modern-vox.md`). Lines that carry the pitch deserve their own drawn scene: add a component to `src/index.jsx`. Never overwrite a source file or an earlier version.
 
 ## Step 8. Check before showing
 ```
@@ -165,6 +165,7 @@ About twice a week, or when they say "improve my system", look wider: `reference
 | `references/cleanup.md` | Dead silence, retakes, filler words, voice clean-up |
 | `references/sops.md` | The step-by-step plan for each kind of video, notes and revisions, hook tests |
 | `references/looks.md` | Layouts, captions, motion, colour, sounds, which picture for which line |
+| `references/modern-vox.md` | "Modern Vox", "Vox style", split screen with a paper board, cut-outs and charts above the speaker |
 | `references/playbook.md` | Building any edit, long or short |
 | `references/craft.md` | Editing basics: cut types, rhythm, sound, colour, speed, what to leave alone |
 | `references/platforms.md` | The safeguards for each platform, sizes, safe areas, export, posting, music rules, reading the numbers after posting |
