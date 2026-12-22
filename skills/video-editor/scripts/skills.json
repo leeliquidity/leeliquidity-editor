@@ -1485,6 +1485,87 @@
    "license": "MIT",
    "group": "core",
    "kind": "skill"
+  },
+  {
+   "name": "higgsfield-generate",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-generate",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-faceless-video",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-faceless-video",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-video-explainer",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-video-explainer",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-youtube-thumbnail",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-youtube-thumbnail",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-soul-id",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-soul-id",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-product-photoshoot",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-product-photoshoot",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-marketplace-cards",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-marketplace-cards",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-brandkit",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-brandkit",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
+  },
+  {
+   "name": "higgsfield-websites",
+   "repo": "higgsfield-ai/skills",
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "path": "higgsfield-websites",
+   "license": "MIT",
+   "group": "higgsfield",
+   "kind": "skill"
   }
  ]
 }

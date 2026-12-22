@@ -173,4 +173,5 @@ About twice a week, or when they say "improve my system", look wider: `reference
 | `references/memory.md` | Moving memory, or using Obsidian |
 | `references/self-improve.md` | "Improve my system", or the twice-weekly review |
 | `references/skills.md` | Choosing a companion skill, or finding a new one |
+| `references/video-tools.md` | Ghost Editor, FFmpeg Skill, Higgsfield Editorial Motion Graphics, Claude Shorts or OpenMontage: which one, setup, what to say |
 | `references/resources.md` | Every link, repo and creator behind this skill |

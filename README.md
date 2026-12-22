@@ -13,6 +13,7 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - A guided first-time setup, and a tip to switch to voice so you can talk through changes
 - Asks which platform each video is for and sets the safeguards: size, safe areas, length, music and export settings, plus a check for phone-footage faults
 - A guide to AI-generated video: which tool, prompts, order of work, cost
+- Knows when to reach for Ghost Editor, FFmpeg Skill, Claude Shorts, OpenMontage and Higgsfield, with setup and an example prompt for each
 - A skill finder that looks for a new skill when a job needs one
 - Works with other agents for research and a second opinion, and gets smarter after every round of feedback
 
@@ -36,7 +37,7 @@ Start a new chat and say **"edit my video"**. It walks you through the rest.
 - Rendering needs Claude Code. The normal chat can do the interview, plan and prompts.
 
 ## Good to know
-- Around 165 companion skills can be downloaded from their original makers' pages. Each keeps its own licence.
+- Around 175 companion skills can be downloaded from their original makers' pages. Each keeps its own licence.
 - Graphics are drawn with Remotion, which bigger companies need a paid licence for.
 - Lessons it saves stay on your computer, unless you put that folder in a synced one.
 - Only use faces, voices and client results you have permission to use.
