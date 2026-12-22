@@ -2,7 +2,7 @@
 """A library of editing styles, measured from the videos a person sends.
   style.py measure a.mp4 b.mp4 c.mp4 --out study      numbers for each video, side by side
   style.py save "NAME" --project PROJECT --card card.md [--ref LINK]    keep a finished look
-  style.py list                                       every saved style and the seven starters
+  style.py list                                       every saved style and the eight starters
   style.py use "NAME" --project PROJECT               put a style on an edit (the old one is kept)
   style.py mix "NEW" --project PROJECT --base "A" --captions "B" --motion "C" --colour "D"
 Saved styles live beside the memory (VIDEO_MEMORY_DIR), so they are there next time."""

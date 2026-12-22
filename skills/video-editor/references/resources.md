@@ -56,6 +56,8 @@ Use them to name a style quickly, then watch the real thing with `references/cop
 
 Two more posts were sent but were already removed or private: DcLf0V_sO6A, DcpLuSIvaSx.
 
+**corbinsylk, "Effect of the Day 6: Modern Vox"** (https://www.instagram.com/reels/De2ii0uTyqm/): the inspiration for `modern-vox.md`. Watched and measured; their prompt was not received and nothing of theirs is included. Fonts for the board (Anton, Instrument Serif, Caveat, Inter, Space Mono) are open fonts under the SIL Open Font License 1.1, downloaded with each project.
+
 ## Pages and guides
 | Resource | What for |
 |---|---|
