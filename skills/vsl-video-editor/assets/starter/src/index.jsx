@@ -52,11 +52,12 @@ const Captions = ({T}) => {
   const {width, height} = useVideoConfig();
   const g = EDIT.scenes.find((s) => T >= s.from && T < s.to && s.captions === false);
   const q = LINES.find((x) => T >= x.a && T < x.b);
-  if (!q || g || S.captions.show === false) return null;
+  const late = q && EDIT.scenes.some((s) => s.captions === false && q.a >= s.from && q.a < s.to); // a line that began under a caption-free scene does not pop up as it ends
+  if (!q || g || late || S.captions.show === false) return null;
   const C = S.captions, up = C.upper ? 'uppercase' : 'none';
   const text = q.l.map((w) => w[0]).join(' ');
   const size = Math.min((C.size * height) / 1080, (width * 0.86) / (text.length * (C.upper ? 0.66 : 0.56)));
-  return <div style={{position: 'absolute', left: `${C.x ?? 0}%`, width: `${C.width ?? 100}%`, top: `${C.y}%`, textAlign: C.align || 'center', fontFamily: FONT, fontWeight: C.weight, fontSize: size, lineHeight: 1.1, letterSpacing: '-.02em', textTransform: up, color: C.color, textShadow: C.shadow}}>
+  return <div style={{position: 'absolute', left: `${C.x ?? 0}%`, width: `${C.width ?? 100}%`, top: `${height > width && !C.anyY ? Math.min(C.y, 60) : C.y}%`, textAlign: C.align || 'center', fontFamily: FONT, fontWeight: C.weight, fontSize: size, lineHeight: 1.1, letterSpacing: '-.02em', textTransform: up, color: C.color, textShadow: C.shadow}}>
     <span style={{display: 'inline-block', padding: C.box ? '.12em .35em' : 0, background: C.box || 'none', borderRadius: '.22em'}}>
       {q.l.map(([w, a], i) => {
         const hit = strong.has(bare(w)), p = C.wordByWord ? inn(T, a - 0.03, 0.12) : inn(T, q.a - 0.03, 0.12);
@@ -74,10 +75,11 @@ const Side = ({T, s}) => { // words beside the face: use with over: true, and mo
   return <AbsoluteFill style={{background: `linear-gradient(${r ? 270 : 90}deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.65) 32%,rgba(0,0,0,0) 60%)`, justifyContent: 'center', alignItems: r ? 'flex-end' : 'flex-start', padding: `0 ${90 * k}px`}}>{s.lines.map((l, i) => <div key={i} style={{...enter(inn(T, l.at ?? s.from + i * 0.35)), transformOrigin: r ? '100% 50%' : '0 50%', whiteSpace: 'nowrap', fontSize: (l.size || (l.accent ? 140 : 96)) * k, fontWeight: l.heavy || l.accent ? 800 : 600, color: l.accent ? S.accent : '#fff', letterSpacing: '-.04em', lineHeight: 1.04, textShadow: '0 4px 24px rgba(0,0,0,.6)'}}>{l.text}</div>)}</AbsoluteFill>;
 };
 const Count = ({T, s}) => {
-  const p = OUT(cl((T - (s.at ?? s.from)) / (s.count ?? 1.2))), v = s.start + (s.end - s.start) * p, k = useVideoConfig().height / 1080;
-  return <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}><div style={{fontSize: (s.size || 260) * k, lineHeight: 1, fontWeight: 800, letterSpacing: '-.06em', color: S.accent, fontVariantNumeric: 'tabular-nums'}}>{s.prefix || ''}{Math.round(v).toLocaleString('en-US')}{s.suffix || ''}</div>{s.label ? <div style={{...enter(inn(T, s.labelAt ?? s.from)), fontSize: (s.labelSize || 64) * k, fontWeight: 700, marginTop: 20 * k, color: S.ink}}>{s.label}</div> : null}{s.source ? <div style={{fontSize: 26, color: S.ink, opacity: 0.55, marginTop: 16}}>Source: {s.source}</div> : null}</AbsoluteFill>;
+  const {width, height} = useVideoConfig(), p = OUT(cl((T - (s.at ?? s.from)) / (s.count ?? 1.2))), v = s.start + (s.end - s.start) * p, k = height / 1080;
+  const longest = `${s.prefix || ''}${Math.round(Math.max(Math.abs(s.start), Math.abs(s.end))).toLocaleString('en-US')}${s.suffix || ''}`.length, fit = Math.min((s.size || 260) * k, (width * 0.9) / (longest * 0.58)); // never wider than the screen
+  return <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}><div style={{fontSize: fit, lineHeight: 1, fontWeight: 800, letterSpacing: '-.06em', color: S.accent, fontVariantNumeric: 'tabular-nums'}}>{s.prefix || ''}{Math.round(v).toLocaleString('en-US')}{s.suffix || ''}</div>{s.label ? <div style={{...enter(inn(T, s.labelAt ?? s.from)), fontSize: (s.labelSize || 64) * k, fontWeight: 700, marginTop: 20 * k, color: S.ink}}>{s.label}</div> : null}{s.source ? <div style={{fontSize: 26, color: S.ink, opacity: 0.55, marginTop: 16}}>Source: {s.source}</div> : null}</AbsoluteFill>;
 };
-const List = ({T, s}) => <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', gap: 26}}>{s.items.map((it, i) => <Panel key={i} style={{...enter(inn(T, it.at ?? s.from + i * 0.4)), width: '62%', padding: '30px 44px', fontSize: 58, fontWeight: 700, borderLeft: `12px solid ${S.accent}`}}>{it.text}</Panel>)}</AbsoluteFill>;
+const List = ({T, s}) => { const {width, height} = useVideoConfig(), tall = height > width, f = tall ? width * 0.058 : 58 * (height / 1080); return <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', gap: f * 0.45}}>{s.items.map((it, i) => <Panel key={i} style={{...enter(inn(T, it.at ?? s.from + i * 0.4)), width: tall ? '86%' : '62%', padding: `${f * 0.5}px ${f * 0.75}px`, fontSize: f, fontWeight: 700, borderLeft: `${Math.round(f * 0.2)}px solid ${S.accent}`}}>{it.text}</Panel>)}</AbsoluteFill>; };
 const Shot = ({T, s}) => { // screenshot, photo or advert: real pictures only, blurred first with blur.py if they show private details
   const q = (T - s.from) / (s.to - s.from), tall = s.scroll ? {objectFit: 'cover', objectPosition: `50% ${q * 100}%`, height: '100%'} : {maxHeight: '100%'};
   return <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}><div style={{...enter(inn(T, s.from)), height: '78%', maxWidth: '86%', display: 'flex', overflow: 'hidden', borderRadius: S.radius, boxShadow: S.shadow, scale: String(1 + 0.04 * q)}}><Img src={staticFile(s.src)} style={{maxWidth: '100%', ...tall}} /></div>{s.note ? <div style={{position: 'absolute', bottom: '3.5%', fontSize: 26, color: S.ink, opacity: 0.75}}>{s.note}</div> : null}</AbsoluteFill>;

@@ -46,7 +46,7 @@ if a.list:
     for s in S:
         by[s['group']].append(s)
     for g, v in by.items():
-        print(f'\n[{g}] {len(v)}')
+        print(f'\n[{g}] {len(v)} skills, {sum(1 for s in v if not target(s).exists())} new')
         for s in v:
             print(f"  {'have' if target(s).exists() else 'new '}  {s['name']}  <- github.com/{s['repo']}  ({s['license']})")
     sys.exit()

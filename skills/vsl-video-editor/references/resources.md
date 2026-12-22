@@ -30,8 +30,10 @@ Use them to name a style quickly, then watch the real thing with `references/cop
 | https://www.instagram.com/reel/DgAcVKdPa5U/ | Nick Saraev | Taking a video apart shot by shot with rea-video |
 | https://www.instagram.com/reel/DgRw_bGItZw/ | @modernaicoder | Carousel of video repos |
 | https://www.instagram.com/reel/DgUO4YLPBNC/ | Nick Saraev | One picture per noun, changes on the word |
-| https://www.instagram.com/reel/DgWayatEmdf/ | Liam | Circle match cut |
-| https://www.instagram.com/reel/Dg0ZqYUs9hg/ | @skool_com | Documentary pacing for a talking story |
+| https://www.instagram.com/reel/DgWayatEmdf/ | simplifyinai | Match cuts built from public-domain footage |
+| https://www.instagram.com/reel/Dg0ZqYUs9hg/ | @skool_com | Editor project files and templates as a way to learn a style |
+| https://www.instagram.com/reel/DhFpT8bzS5D/ | harshit | Avatar route walkthrough |
+| https://www.instagram.com/reel/DgzXBotyvbk/ | vyron | After Effects project-file style |
 | https://www.instagram.com/reel/DgQbZrvB9fn/ | Kallaway | Hook and story structure |
 | https://www.instagram.com/reel/DhNyf6UpVSt/ | @edita.visuals | Edit style demo (their club is paid) |
 | https://www.instagram.com/reel/DhNKg-Vhml_/ | @eightsenses.media | AI edit demo (their pack is paid) |
@@ -79,6 +81,7 @@ Two more posts were sent but were already removed or private: DcLf0V_sO6A, DcpLu
 | https://github.com/zhouxiaoka/autoclip | Long video to clips app | A separate app, MIT |
 | https://github.com/nexu-io/openmotion | Motion graphics app | A separate app, Apache-2.0 |
 | https://github.com/Huanshere/VideoLingo | Subtitles and dubbing app | A separate app, Apache-2.0, needs AI keys |
+| https://github.com/LPengYang/MotionClone | Copies motion from a reference clip with AI | Research code, needs a strong GPU |
 | https://github.com/Bujiazi/MotionClone | Copies camera motion with AI | No licence, needs a strong GPU |
 | https://github.com/mattypark/Motion-graphics-skill | Motion graphics skill | No licence |
 | https://github.com/zhuyansen/awesome-claude-video-skills | List of video skills | A list, good for finding more |
@@ -106,8 +109,22 @@ Two more posts were sent but were already removed or private: DcLf0V_sO6A, DcpLu
 | https://github.com/tt-a1i/archify | Diagrams | Overlaps `diagram-design` |
 | https://github.com/hugohe3/ppt-master | Slides | Not video |
 
+Also named by the owner from the agency-agents collection: visual-storyteller and content-creator (the `agents` group installs the three video ones; add these two from the same repo if wanted).
+
 ## Tools
 FFmpeg (ffmpeg.org), Remotion (remotion.dev), Whisper (github.com/openai/whisper), yt-dlp (github.com/yt-dlp/yt-dlp), Node.js, Python, OpenCV, Obsidian (obsidian.md, optional). Paid and optional: HeyGen, ElevenLabs, After Effects, Auphonic, Higgsfield.
+
+### Named in the tutorials and reels
+None of these is needed, and we have not tested them. Some names came from captions, so check the name, price and licence before suggesting one.
+- **Speech to text:** WhisperX and Faster Whisper (free), Parakeet (free), Deepgram, Fish Audio
+- **Recording and rough cuts:** OBS (free), Screen Studio, Tella, Descript, CapCut, Instagram Edits, OpenCut
+- **Finishing:** Premiere Pro, DaVinci Resolve, HyperFrames Studio
+- **Sound:** Earshot (included), Epidemic Sound, Pixabay, Suno (paid plan and a counted download, or it is not for commercial use), Adobe Podcast voice clean-up, Auphonic
+- **Graphics and assets:** LottieFiles, Mixamo and itch.io (3D figures), Blender, 21st.dev, Dribbble, Pinterest for mood boards, Playwright for capturing real pages
+- **AI pictures and clips, paid:** Google Flow, Seedance, Nano Banana, GPT Image, Replicate, Higgsfield, Beeble for relighting, BiRefNet for cut-outs
+- **Clips, research and posting:** Opus Clip, vidIQ, Perplexity, Blotato, Postiz
+
+Several tutorials suggest switching off all permission prompts or pasting an API key into the chat. Don't.
 
 ## Installed automatically
 `scripts/skills.json` holds every one with its repo, tested commit and licence. `references/skills.md` says when to use which.
@@ -163,3 +180,8 @@ Listed for learning. Notes came from transcripts, not from watching.
 - https://youtu.be/2t2llblz6vs : HeyGen Tutorial: From AI Clone to Full Video Production
 - https://youtu.be/eowPZ0ibYrA : Create Your AI Twin with HeyGen 16 August 2025
 - https://youtu.be/ZZPbWQZX-tg : Build Your Digital twin avatar in 3 Easy Steps-PLUS Building a Robot Avatar
+
+## Research round, December 2026
+The guides `craft.md`, `platforms.md`, `honesty.md` and `ai-video.md` come from a research round on simple editing, short-form, long-form, sales and other video types, and AI video generation. It was done by web search: about 170 searches, read as summaries of the pages. The session could not open most pages in full and could not open YouTube itself, so no YouTube tutorial was watched for this round. Where a figure matters, those guides say to check the official page. Sources the summaries leaned on most: YouTube Help, Instagram's creator pages and Meta's developer and ads pages, TikTok's ads help, Google Ads policy pages, FFmpeg's filter manual, the US FTC's endorsement and fake-review rules, W3C's accessibility guidelines, captioning guides from the BBC, Netflix and DCMP, and the makers' pages for ElevenLabs, HeyGen, Google Veo, Kling, Runway, Luma, Suno and Midjourney.
+
+To study YouTube tutorials directly, give the editor the links or the files and it will watch them with `watch.py`.

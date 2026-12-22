@@ -1323,6 +1323,168 @@
    "license": "MIT",
    "group": "copy",
    "kind": "skill"
+  },
+  {
+   "name": "find-skills",
+   "repo": "vercel-labs/skills",
+   "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
+   "path": "skills/find-skills",
+   "license": "MIT",
+   "group": "finder",
+   "kind": "skill"
+  },
+  {
+   "name": "video-prompting",
+   "repo": "Square-Zero-Labs/video-prompting-skill",
+   "commit": "d70bcc83b781cb2991a988ff0e489b09aa1e82a8",
+   "path": "video-prompting",
+   "license": "Apache-2.0",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "smixs__video",
+   "repo": "smixs/visual-skills",
+   "commit": "df65a20f68f46ec36314a0b77fbf446da86b1f23",
+   "path": "video",
+   "license": "CC-BY-4.0",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "shortfilm-prompt",
+   "repo": "jnMetaCode/ai-shortfilm-prompts",
+   "commit": "0a4f5cf102fb5cc8e9d34bb427671b49eb8bdfe3",
+   "path": "skills/shortfilm-prompt",
+   "license": "MIT",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "cinematic-director",
+   "repo": "wuwangzhang1216/DirectorSKILL",
+   "commit": "c65ae0d14457053efb1e354c7e7f7e120d97fad1",
+   "path": ".",
+   "license": "MIT",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "fal-prompting",
+   "repo": "fal-ai-community/skills",
+   "commit": "d002845b98ab6c19757cab9d73f5865407baa940",
+   "path": "skills/fal-prompting",
+   "license": "MIT",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "google-veo",
+   "repo": "calesthio/generative-media-skills",
+   "commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+   "path": "skills/providers/video-generation/google-veo",
+   "license": "MIT",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "storyboard-previsualization",
+   "repo": "calesthio/generative-media-skills",
+   "commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+   "path": "skills/production/creative-direction/storyboard-previsualization",
+   "license": "MIT",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "coreyhaines31__video",
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+   "path": "skills/video",
+   "license": "MIT",
+   "group": "ai-video",
+   "kind": "skill"
+  },
+  {
+   "name": "coreyhaines31__ad-creative",
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+   "path": "skills/ad-creative",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "ugc-scriptwriter",
+   "repo": "machina-exm/machinas-ugc-studio",
+   "commit": "833432c482de050abb2893d619319767e9c3bbab",
+   "path": "skills/ugc-scriptwriter",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "yt-script",
+   "repo": "Jakeschincariol/youtube-agent-skill",
+   "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+   "path": "skills/yt-script",
+   "license": "MIT",
+   "group": "youtube",
+   "kind": "skill"
+  },
+  {
+   "name": "yt-edit",
+   "repo": "Jakeschincariol/youtube-agent-skill",
+   "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+   "path": "skills/yt-edit",
+   "license": "MIT",
+   "group": "youtube",
+   "kind": "skill"
+  },
+  {
+   "name": "yt-chapters",
+   "repo": "Jakeschincariol/youtube-agent-skill",
+   "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+   "path": "skills/yt-chapters",
+   "license": "MIT",
+   "group": "youtube",
+   "kind": "skill"
+  },
+  {
+   "name": "yt-package",
+   "repo": "Jakeschincariol/youtube-agent-skill",
+   "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+   "path": "skills/yt-package",
+   "license": "MIT",
+   "group": "youtube",
+   "kind": "skill"
+  },
+  {
+   "name": "yt-retention",
+   "repo": "Jakeschincariol/youtube-agent-skill",
+   "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+   "path": "skills/yt-retention",
+   "license": "MIT",
+   "group": "youtube",
+   "kind": "skill"
+  },
+  {
+   "name": "long-form-youtube",
+   "repo": "yaxeen/storytelling-skills",
+   "commit": "24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f",
+   "path": "skills/long-form-youtube",
+   "license": "MIT",
+   "group": "youtube",
+   "kind": "skill"
+  },
+  {
+   "name": "clipify",
+   "repo": "louisedesadeleer/clipify",
+   "commit": "4cf39e798693c1e4c810f942ad7d2d6d019c4bd7",
+   "path": ".",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
   }
  ]
 }

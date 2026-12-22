@@ -33,11 +33,11 @@ winget install --id yt-dlp.yt-dlp -e
 ```
 **Linux or a cloud session:**
 ```bash
-sudo apt install -y ffmpeg git python3-venv
+sudo apt install -y ffmpeg git python3-venv nodejs npm
 ```
 
 ## 2. The Python parts
-A private folder keeps these away from everything else:
+`doctor.py` prints an install line for the Python that ran it. On a personal computer, prefer the private folder below, which keeps these away from everything else:
 ```bash
 python3 -m venv ~/.video-editor-venv
 ```
@@ -47,14 +47,17 @@ python3 -m venv ~/.video-editor-venv
 On Windows use `%USERPROFILE%\.video-editor-venv\Scripts\pip`. From then on run this skill's scripts with that folder's Python, and save that path in memory. Whisper is a large download (a few GB on Linux). For a smaller one on a computer without a graphics card, install torch first with `--index-url https://download.pytorch.org/whl/cpu`.
 
 ## 3. The companion skills
-Show the list, then install what the job needs. `core,style-copy,brain` covers most edits.
+Show the list, then install what the job needs. `core,style-copy,brain,finder` covers most edits. Add `youtube` for long videos and `ai-video` for generated clips.
 ```bash
 python3 SKILL/scripts/install_skills.py --list
 ```
 ```bash
-python3 SKILL/scripts/install_skills.py --groups all
+python3 SKILL/scripts/install_skills.py --groups core,style-copy,brain,finder
 ```
-They come from their original public repos at the version that was tested. Existing skills are never replaced. Then start a new session. Installing everything adds over 140 skills to Claude's list, which uses some of its attention in every chat, so suggest `all` only to people who make a lot of video.
+Everything at once is `--groups all`.
+They come from their original public repos at the version that was tested. Existing skills are never replaced. Then start a new session. Installing everything adds over 160 skills to Claude's list, which uses some of its attention in every chat, so suggest `all` only to people who make a lot of video.
+
+**The skill finder** (`find-skills`, in the `finder` group) searches the public skill directory when a job needs something not on this list. It uses `npx skills`, which needs Node.js and sends anonymous usage data unless `DISABLE_TELEMETRY=1` is set, so run it as `DISABLE_TELEMETRY=1 npx skills find WORDS`. Skills it finds are not ones this skill has tested: read the SKILL.md, check who made it, and install only with the person's yes. Never add `-y` or `-g`.
 
 If they have the Wajid pack as a zip: `install_skills.py --pack path/to/file.zip`. It needs After Effects, and it is theirs to use, not to pass on, unless its maker agrees.
 
