@@ -62,7 +62,15 @@ They come from their original public repos at the version that was tested. Exist
 If they have the Wajid pack as a zip: `install_skills.py --pack path/to/file.zip`. It needs After Effects, and it is theirs to use, not to pass on, unless its maker agrees.
 
 ## 4. HeyGen and ElevenLabs
-Only if they won't film, or want a new voice. Follow "Set up once" in `heygen-elevenlabs.md`.
+Ask everyone: "Do you have HeyGen and ElevenLabs accounts?" Say why: for this skill to work properly they need the HeyGen studio, because it makes the avatars and the lip-sync. Without it, editing their own footage works, but videos without filming do not.
+
+- **They have the accounts:** connect them as in "Set up once" in `heygen-elevenlabs.md`, then install the skills that go with them. Tell them what is being added; saying they have the accounts and want this set up is the yes for these skills.
+```bash
+python3 SKILL/scripts/install_skills.py --groups heygen,elevenlabs
+```
+  If they have only one of the two, install only that group. Installing is free; making a voice or video uses their credits and still needs its own yes.
+- **Not yet:** tell them it is worth getting, and that both are paid. Carry on with setup, and do this step the moment they say they have an account, even in the middle of a job.
+- **Never:** fine for people who only edit what they film. Do not bring it up again unless a job needs it.
 
 ## 5. Agents
 Ask what they have and follow `agents.md`.

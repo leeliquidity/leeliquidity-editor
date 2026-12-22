@@ -51,7 +51,7 @@ Go through every group, in detail: this is the one time they hear all of it. One
 > 1. **Claude Code** on your computer (the desktop app works). That's where I do the editing.
 > 2. **Four free programs** I run in the background: FFmpeg, Node.js, Git and Python with Whisper. I'll install them with you.
 > 3. **The companion skills**, starting with the core pack and the skill finder.
-> 4. **ElevenLabs and HeyGen**, connected to Claude, if you ever want a video without filming. Paid, and optional.
+> 4. **HeyGen's studio, plus ElevenLabs for the voice**, connected to Claude. For me to work properly you need the HeyGen studio: it's what makes the avatars and lip-sync, so I can't make videos without filming until you have it. Both are paid, on your own accounts. Once you have them, I add their skills for you. Only editing footage you film yourself? I can do that without them.
 > 5. **An agent or two** such as Muse, Grok Bot or Hermes for research and a second pair of eyes. Optional, recommended.
 > 6. **A memory folder that is kept**, so I never forget you. Obsidian is optional, for reading it.
 > 7. **Voice.** Talking is faster than typing for this.
@@ -61,7 +61,7 @@ Go through every group, in detail: this is the one time they hear all of it. One
 
 The first message ends here: hello, tour, recommended setup with a tick beside what `doctor.py` already found, and "want to set up now?". If they already said they will not record, add the face, voice and consent questions from `interview.md` to that same message, since the whole plan depends on them. Each setup step after that needs its own yes.
 
-Run `doctor.py` and tell them in one line what is already there. Skip every step that is already fine. Then walk through `setup.md` one step at a time. For each step say what it is for, ask, do it, and confirm it worked before the next. Things that need their password or their own account are theirs to click. Finish with the first test picture from `setup.md` step 6 and show it to them, so they see it working.
+Run `doctor.py` and tell them in one line what is already there. Skip every step that is already fine. Then walk through `setup.md` one step at a time. Always ask whether they have HeyGen and ElevenLabs accounts; if they do, install those skills as part of setup (`setup.md` step 4). For each step say what it is for, ask, do it, and confirm it worked before the next. Things that need their password or their own account are theirs to click. Finish with the first test picture from `setup.md` step 6 and show it to them, so they see it working.
 
 Two exits, so setup never traps anyone:
 - "Later" or "just edit": do what is possible now and come back to setup when a step needs it.

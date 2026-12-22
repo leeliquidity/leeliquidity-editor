@@ -7,7 +7,7 @@ ElevenLabs makes the voice. HeyGen makes the face. This studio does the edit. Th
 2. Connect both to Claude: claude.ai, Settings, Connectors, add **HeyGen** and **ElevenLabs**, sign in. In Claude Code, connectors from the same account usually appear too. Start a new session afterwards.
 3. Check that you can see the tools by asking each for the account or credit balance. That is free.
 4. Without connectors they can use both websites by hand. Give them the exact file and settings, and they bring back the result.
-5. Companion skills: `heygen-avatar`, `heygen-video`, `heygen-translate`, and the `elevenlabs` group.
+5. As soon as they have the accounts, install the companion skills: `python3 SKILL/scripts/install_skills.py --groups heygen,elevenlabs` (`heygen-avatar`, `heygen-video`, `heygen-translate` and seven ElevenLabs ones). They show up in a new session.
 
 Keys belong in the connector or the app's own sign-in. Never in chat, a file or memory.
 

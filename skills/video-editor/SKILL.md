@@ -42,7 +42,7 @@ A first-time client gets setup right after the tour, as `references/welcome.md` 
 
 **When a job needs something no installed skill covers**, look first in `references/skills.md`, then use the `find-skills` skill (group `finder`) to search for one. Show the person what you found, who made it and how many people use it, read its SKILL.md before trusting it, and install only on their yes.
 
-Look at your own tool list for HeyGen and ElevenLabs. If they are there, say "connected, I'll check the balance before we price anything". If not, say they can be connected later.
+Look at your own tool list for HeyGen and ElevenLabs. If they are there, say "connected, I'll check the balance before we price anything". If not, say that for the skill to work properly they need the HeyGen studio (it makes the avatars and lip-sync), that editing their own footage works without it, and that it can be connected later. The moment they have the accounts, install the skills that go with them: `install_skills.py --groups heygen,elevenlabs` (`references/setup.md` step 4).
 
 ## Step 1. The interview
 Read `references/interview.md` and use its questions. Skip anything already answered, and keep each round short so it is easy to answer by voice. It covers:
