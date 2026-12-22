@@ -79,4 +79,4 @@ Test one change at a time with the same audio. The first faults to appear are te
 - **More looks:** add looks to one approved avatar rather than making new ones.
 
 ## Rules
-Only faces and voices the person owns or has permission for; the voice owner does the clone step on their own account. An avatar is never a customer: no fake testimonials. A cloned voice plus lip-sync is "a real person saying words they did not record", so the app's AI label goes on when it is posted, and an ad with an AI presenter carries a small visible note. Full rules: `honesty.md`. Generated clips, pictures and music: `ai-video.md`.
+Only faces and voices the person owns or has permission for; the voice owner does the clone step on their own account. An avatar is never a customer: no fake testimonials. A cloned voice plus lip-sync is "a real person saying words they did not record", so the app's AI label goes on when it is posted, and an ad with an AI presenter carries a small visible note. Generated clips, pictures and music: `ai-video.md`.

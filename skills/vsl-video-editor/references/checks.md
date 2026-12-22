@@ -13,7 +13,7 @@ By eye, on the sheet and on stills at every new graphic:
 - [ ] Same font, colours and motion from start to end
 - [ ] Private details blurred, checked at full size, including while things move
 - [ ] Numbers have a source; no claim that is not in the script
-- [ ] Every result shown has proof on file and the typical result beside it; any paid or gifted speaker is disclosed in picture and sound (`honesty.md`)
+- [ ] Every result shown has proof on file and the typical result beside it; any paid or gifted speaker is disclosed in picture and sound
 - [ ] AI face, voice or realistic scene: consent on file, the label answer handed over, no AI "customer"
 - [ ] Words have clear contrast on the brightest frame they cross; nothing flashes more than three times a second
 - [ ] One effect per cut at most; no dissolve between two takes of the same face; no volume jump between clips

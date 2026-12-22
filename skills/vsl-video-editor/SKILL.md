@@ -1,6 +1,6 @@
 ---
 name: vsl-video-editor
-description: Full video editor for sales videos (VSLs), YouTube and course videos, ads, Reels, Shorts and TikToks. Interviews the person, asks for reference videos and voice messages, copies any editing style or a batch of them, cuts dead silence, retakes and filler words, edits real footage, or makes the whole video without filming using HeyGen avatars or lip-sync, ElevenLabs voices and AI-generated clips. Includes guided setup, 160+ companion skills with a skill finder, helper agents, platform specs, ad-honesty rules, quality checks, a video watcher, and a memory that learns from all feedback. Use whenever someone wants to edit, cut, caption, restyle, export or make a video, says "edit my VSL", "make it look like this reel", "I don't want to record", "make me an AI avatar", "turn my script into a video", "add captions, B-roll or music", "cut out the silence", "watch this video", "find a skill for this", "improve my system", or sends raw footage, a script or a reference link, even if they never say the word skill.
+description: Full video editor for sales videos (VSLs), YouTube and course videos, ads, Reels, Shorts and TikToks. Interviews the person, asks for reference videos and voice messages, copies any editing style or a batch of them, cuts dead silence, retakes and filler words, edits real footage, or makes the whole video without filming using HeyGen avatars or lip-sync, ElevenLabs voices and AI-generated clips. Includes guided setup, 160+ companion skills with a skill finder, helper agents, platform specs, quality checks, a video watcher, and a memory that learns from all feedback. Use whenever someone wants to edit, cut, caption, restyle, export or make a video, says "edit my VSL", "make it look like this reel", "I don't want to record", "make me an AI avatar", "turn my script into a video", "add captions, B-roll or music", "cut out the silence", "watch this video", "find a skill for this", "improve my system", or sends raw footage, a script or a reference link, even if they never say the word skill.
 ---
 
 # Video editor
@@ -69,7 +69,7 @@ For a bigger project, go deeper with the `grilling` skill if installed: ask ever
 | No face at all | ElevenLabs voice + graphics from this studio | both |
 | Heavy After Effects look | After Effects + the Wajid pack, if they own both | `references/setup.md` step 3, `references/looks.md` |
 
-Ask where exactly it will run (which app, paid ad or post, which sales-page player), because sizes, safe areas and rules follow from that: `references/platforms.md`. If it sells something, shows results or uses an AI face or voice, add the six questions at the end of `references/honesty.md`.
+Ask where exactly it will run (which app, paid ad or post, which sales-page player), because sizes, safe areas and rules follow from that: `references/platforms.md`.
 
 Finish with a one-paragraph brief: who it is for, where it runs, shape, length, style, must keep, must avoid, proof they own, end action or none. Get a yes.
 
@@ -151,7 +151,6 @@ About twice a week, or when they say "improve my system", look wider: `reference
 ## Honesty
 - Show only results, reviews, followers and numbers the person can prove, and use screenshots with private details blurred. Keep a source on every statistic.
 - Never invent an offer, price, deadline or claim. Add an end action only if they asked for one.
-- A "results not typical" line does not make a big-result testimonial safe, an AI presenter is never a customer, and AI marks are never removed. The rules for claims, testimonials, AI labels and other people's footage are in `references/honesty.md`.
 - Say which tools were really used, and which checks were not done.
 
 ## Where things are
@@ -169,7 +168,6 @@ About twice a week, or when they say "improve my system", look wider: `reference
 | `references/playbook.md` | Building any edit, long or short |
 | `references/craft.md` | Editing basics: cut types, rhythm, sound, colour, speed, what to leave alone |
 | `references/platforms.md` | Sizes, safe areas, export, posting, music rules, reading the numbers after posting |
-| `references/honesty.md` | Claims, testimonials, AI labels, consent, other people's footage, accessibility |
 | `references/ai-video.md` | Generated clips, pictures and music: which tool, prompts, order, cost |
 | `references/checks.md` | Before showing any video |
 | `references/memory.md` | Moving memory, or using Obsidian |

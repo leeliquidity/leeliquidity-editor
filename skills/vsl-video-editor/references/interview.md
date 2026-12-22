@@ -51,15 +51,12 @@ Ask each time, including for returning clients and small jobs:
 - List back what arrived, with a line on where each piece could go, and run `probe.py` on each clip.
 - Ask what must be used and what is only "if it fits".
 - Only after seeing what they have, list what is still missing: for each, the exact shot or picture, the moment and spoken line it sits on, how long it stays up, and the shape (wide or tall). Do not fill gaps with weak stock.
-- Other people's clips, songs and logos need permission (`honesty.md` section 5).
+- Other people's clips, songs and logos need permission.
 
 In the no-recording round too, ask what footage, photos, screenshots or music they want included.
 
 ## Round 3, only what is still open
 Where exactly it runs (which app; post or paid ad; for a sales page, which player), shape (16:9 for a page or YouTube, 9:16 for Reels), length, captions or none, music mood with one example song, brand colours and font, languages, deadline, who approves.
-
-## When it sells, shows results or uses AI
-Ask the six questions at the end of `honesty.md`: proof for claims and what a typical customer gets, whether people on screen were paid or gave permission, any AI face or voice and where the ad will run, whether the price appears and when the button does.
 
 ## Listening to a voice message
 1. Transcribe it. Read all of it before replying.

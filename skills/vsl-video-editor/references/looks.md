@@ -66,4 +66,4 @@ Limelight: local services. Afterglow: premium, moody. Cutaway: ads with real-wor
 
 ## Two limits on every look
 - **Flashing:** nothing flashes more than three times in one second. One quick flash on a hit is fine; a strobe is not.
-- **Contrast:** words need an outline, shadow or box over moving footage. Test on the brightest frame they cross. Details: `honesty.md` section 6.
+- **Contrast:** words need an outline, shadow or box over moving footage. Test on the brightest frame they cross.

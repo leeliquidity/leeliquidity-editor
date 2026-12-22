@@ -32,8 +32,6 @@ Go through every group, in detail: this is the one time they hear all of it. One
 >
 > **I get it ready to post.** The right size and safe area for each app so buttons never cover your words, a caption file, a cover, post text, YouTube chapters, and a check for the phone-footage faults that make uploads look grey. After it is posted, send me the retention graph and I'll tell you what to change next time.
 >
-> **I keep you out of trouble.** I know the rules for claims and testimonials in ads, when an AI label is needed, and what music a business account may use. I'll say so before something gets a video rejected.
->
 > **I turn one video into many.** A long video into shorts, one body with three to five different hooks to test, the same five seconds in several styles so you can pick, and other languages with translation and dubbing.
 >
 > **I clean up sound and picture.** Hiss, rumble and uneven volume in the voice, grey-looking phone footage, long looks away from the lens covered with a picture. Real 3D scenes too, when a video calls for one.
@@ -63,7 +61,7 @@ Go through every group, in detail: this is the one time they hear all of it. One
 
 The first message ends here: hello, tour, recommended setup with a tick beside what `doctor.py` already found, and "want to set up now?". If they already said they will not record, add the face, voice and consent questions from `interview.md` to that same message, since the whole plan depends on them. Each setup step after that needs its own yes.
 
-Run `doctor.py` and tell them in one line what is already there. Skip every step that is already fine. If they mention a claim, a customer result or an AI face while you set up, deal with that first (`honesty.md`); it can change the whole plan. Then walk through `setup.md` one step at a time. For each step say what it is for, ask, do it, and confirm it worked before the next. Things that need their password or their own account are theirs to click. Finish with the first test picture from `setup.md` step 6 and show it to them, so they see it working.
+Run `doctor.py` and tell them in one line what is already there. Skip every step that is already fine. Then walk through `setup.md` one step at a time. For each step say what it is for, ask, do it, and confirm it worked before the next. Things that need their password or their own account are theirs to click. Finish with the first test picture from `setup.md` step 6 and show it to them, so they see it working.
 
 Two exits, so setup never traps anyone:
 - "Later" or "just edit": do what is possible now and come back to setup when a step needs it.

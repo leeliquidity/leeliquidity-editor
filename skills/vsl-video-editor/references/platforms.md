@@ -88,7 +88,6 @@ Make one high-quality master and make every other copy from it, never a copy of 
 - **Variants must really differ.** Five ads that differ by one caption word are treated as one ad. Change the person, the setting, the format or the angle.
 - **Hook rate** = 3-second views divided by times shown. Compare hooks only at the same total length. A good hook rate with poor sales means the body or the offer is the problem.
 - **A tired ad:** clicks falling week on week while cost per result climbs. Try a new hook on the same body first.
-- **Rules for claims in ads:** `references/honesty.md`.
 
 ## 6. Sales page players, web pages, email
 
@@ -117,7 +116,7 @@ Make one high-quality master and make every other copy from it, never a copy of 
 - The caption file (`transcribe.py --srt`). Upload it to YouTube; on TikTok and Instagram correct the automatic captions.
 - Post text per app: a plain first line with the words people search, 3 to 5 specific hashtags on Instagram, a YouTube title and description.
 - A cover per app.
-- The label answers: AI label on or off, paid partnership on or off (`references/honesty.md`).
+- The label answers: AI label on or off, paid partnership on or off.
 - For YouTube: chapters, end screen plan, three covers and titles, related video for each Short.
 
 ## 10. Numbers to read after posting

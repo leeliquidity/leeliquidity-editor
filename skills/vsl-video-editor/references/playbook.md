@@ -1,6 +1,6 @@
 # Editing playbook
 
-The core rules. Step-by-step plans are in `sops.md`, silence and retakes in `cleanup.md`, layouts, motion, colour and sounds in `looks.md`, editing basics in `craft.md`, sizes and safe areas in `platforms.md`, claims and labels in `honesty.md`.
+The core rules. Step-by-step plans are in `sops.md`, silence and retakes in `cleanup.md`, layouts, motion, colour and sounds in `looks.md`, editing basics in `craft.md`, sizes and safe areas in `platforms.md`.
 
 Contents: by type, hook, cuts, captions, pictures, motion, proof, music and sound, the project files, speed, lessons.
 
@@ -55,7 +55,7 @@ Contents: by type, hook, cuts, captions, pictures, motion, proof, music and soun
 ## Proof
 - Only real screenshots the person supplies and may show. Blur names, faces, emails, order numbers and other people's comments with `blur.py`, then zoom in and check.
 - Do not blur something that changes the meaning, such as a date or "projected".
-- Add a small note: "Client info blurred." For money or health results a "results not typical" line is not enough: ask what a typical customer gets and what proof is on file (`honesty.md`).
+- Add a small note: "Client info blurred." For money or health results a "results not typical" line is not enough: ask what a typical customer gets and what proof is on file.
 
 ## Music and sound
 - The voice wins. Voice at -16 LUFS, music about 12 to 13 dB lower (nearer 18 for fast, dense selling), effects lower still, finished at -14 with peaks under -1.

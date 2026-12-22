@@ -11,7 +11,6 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - A review page where you type notes on each scene
 - A guided first-time setup, and a tip to switch to voice so you can talk through changes
 - Sizes, safe areas and export settings for each app, plus a check for phone-footage faults
-- Rules for ad claims, testimonials, AI labels and music, so a video is not rejected
 - A guide to AI-generated video: which tool, prompts, order of work, cost
 - A skill finder that looks for a new skill when a job needs one
 - Works with other agents for research and a second opinion, and gets smarter after every round of feedback

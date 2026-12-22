@@ -61,7 +61,7 @@ Film or make one body and three to five hooks. Finish hook 1 completely, then sw
 - **Result first:** 4 seconds of the finished thing, then how.
 - **Frozen first frame** with labels landing on the words, so it works muted.
 
-Judge them on mute and ask someone else which stops them. Change one thing per test and read the matching number (`platforms.md` section 10). Variants must really differ: a new person, setting, format or angle, because near-identical ads are treated as one. On Instagram, hooks can be tested free as Trial Reels. Cut hooks, bodies and endings as separate files so winners can be recombined. Claims in ads: `honesty.md`.
+Judge them on mute and ask someone else which stops them. Change one thing per test and read the matching number (`platforms.md` section 10). Variants must really differ: a new person, setting, format or angle, because near-identical ads are treated as one. On Instagram, hooks can be tested free as Trial Reels. Cut hooks, bodies and endings as separate files so winners can be recombined.
 
 ## Podcast and interview
 Sync microphones by the sound wave and check the end of the recording as well as the start, because separate recorders drift over a long take. Cut to whoever speaks, but not for every "yeah"; use the wide shot when both talk or laugh, and hold on a reaction now and then. Never mirror one angle. Zoom at the end of a sentence, when the point lands. Name tags once per person. Keep pauses that carry feeling. Deliverables and loudness for podcast apps: `platforms.md` section 7.
@@ -77,12 +77,12 @@ Voice first, then measure every line: a line longer than its scene makes voices 
 5. AI pictures or clips are paid: list them with prompts and cost, make one, then decide. Draft small, final large.
 
 ## Sales video on a page (extra steps)
-Length follows the size of the next step, not a fixed number: a video that only has to earn a booked call needs less time than one closing a cold purchase. Ask what the button does, whether the price appears, and which player hosts it. The opening must work silent, because most players start muted and restart on the click. Hand over a poster image, an unmute line and the time the button should appear. Details: `platforms.md` section 6. Claims: `honesty.md`.
+Length follows the size of the next step, not a fixed number: a video that only has to earn a booked call needs less time than one closing a cold purchase. Ask what the button does, whether the price appears, and which player hosts it. The opening must work silent, because most players start muted and restart on the click. Hand over a poster image, an unmute line and the time the button should appear. Details: `platforms.md` section 6.
 
 ## Testimonial or case study
 1. Order: who they are and the struggle, why they chose this, what changed, a believable result. Open on the strongest sentence, not the name.
 2. 60 to 150 seconds, plus a 15 to 30 second cut for ads. Name tag once. Cover joins with footage of them using the product.
-3. Never build a sentence they did not say. A result needs context and proof, and any payment or gift is said in the video (`honesty.md`).
+3. Never build a sentence they did not say. A result needs context and proof, and any payment or gift is said in the video.
 4. Hand over: master, short cut, quote stills, caption file. Their written permission stays on file.
 
 ## Product demo, explainer, app launch
@@ -116,7 +116,7 @@ A brand film may leave a feeling; a recruiting video must leave a next step. 60 
 4 to 5 seconds a photo; 5 to 7 for group shots and text; 1.5 to 2.5 for fast sections on the beat. Photos times seconds gives the length. Vary the timing, and add a slow push on each without repeating the same direction twice running.
 
 ## Reaction and commentary
-Keep the commentary audible over the source, pause the source to talk, and cut the source down to what is discussed. A silent face over someone else's video does not earn on YouTube and is the weak case for fair use (`honesty.md` section 5).
+Keep the commentary audible over the source, pause the source to talk, and cut the source down to what is discussed. A silent face over someone else's video does not earn on YouTube and is the weak case for fair use.
 
 ## Notes and revisions
 - Give them a page to mark up: `review.py PROJECT --video NAME-v1.mp4 --out review-v1.html`. Every scene is a row with an empty note box. They click a time, type, and send the notes back in one go.

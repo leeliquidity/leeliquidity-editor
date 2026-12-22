@@ -32,7 +32,7 @@ Use what the person already pays for. If they are choosing, this is a first gues
 5. **Generate video last:** shortest length, lowest resolution, cheapest tier. One clip, approve, then the rest.
 6. **Download immediately.** Save the prompt, the model, the seed and the cost beside each file.
 7. **Redo only the chosen shots at full quality**, then upscale only those.
-8. **Match, grade, grain, sound, captions** in this studio. Label on upload (`honesty.md`).
+8. **Match, grade, grain, sound, captions** in this studio. Label on upload.
 
 ## 3. Writing the prompt
 
