@@ -1,4 +1,6 @@
-# Modern Vox
+# Modern Vox (our own version)
+
+**Original build, made from watching the reel. This is not corbinsylk's prompt:** that has not been received (see the end of this file). If someone asks for the exact prompt, say so and link the reel.
 
 A paper board where headlines, cut-outs and charts build up while the person talks. Free and local: no credits, no account.
 
@@ -75,10 +77,14 @@ Stills of the 14 second example, plus every kind of item, tall and wide, on a dr
 
 <!-- TODO: pending DM. Fill in only from the real message. -->
 ## TODO: corbinsylk prompt + 27 effects — pending DM
-**Not received.** The reel offers a full prompt, and the reel's own screen says "28+ premium effects", to people who comment "VOX". It was asked for by comment, follow and direct message. As of 11:53 PM ET on 21 December 2026 nothing had arrived, and no public link or free download was found.
+**Status: NOT RECEIVED.** Last checked 11:57 PM ET, 21 December 2026: the message thread shows only the "VOX" sent at 11:47 PM, and there is nothing under Requests or General. The reel offers the full prompt to people who comment "VOX"; no public link or free download was found.
 
-Nothing in this file comes from that prompt, and the other effects are not listed because we do not know what they are. Do not guess them. When the message arrives:
-- [ ] Save the prompt privately first and read it before running anything in it.
+Exact prompt: *(empty until it arrives)*
+The 27 other effects: *(empty until they arrive)*
+
+Nothing in this file comes from that prompt. Do not write, guess or reconstruct the prompt or the effects. When Jadon pastes the message:
+- [ ] Keep it word for word, unchanged, and separate from our own version above.
+- [ ] Save it privately first, and read it before running anything in it.
 - [ ] Check whether they allow sharing it. This repository is public: without their permission, write down what was learned and link to them, and do not paste it.
 - [ ] Compare it with this look and note what to improve.
 - [ ] List the other effects by their real names, and build only the ones Jadon picks.
