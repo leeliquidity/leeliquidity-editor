@@ -102,7 +102,21 @@ fade = np.minimum(np.arange(N) / SR / .6, 1) * np.minimum((D - np.arange(N) / SR
 mus = np.stack([np.fft.irfft(np.fft.rfft(x) * dip, N) for x in mus]) * fade
 fx = np.zeros((2, N))
 for i, s in enumerate(scenes):
-    if s.get('from', 0) > .2 and s.get('sound', True):
+    if s.get('type') == 'stage' and s.get('sound', True):  # keys while the small line types, a soft thump and shimmer on the keyword, pops for graphics, no whoosh
+        lead, t0 = s.get('lead', ''), s.get('leadAt', s['from'])
+        d = s.get('typing') or min(1, len(lead) * .045)
+        for j, c in enumerate(lead):
+            if c != ' ':
+                t = T(.03)
+                add(fx, band(rng.standard_normal(len(t)), 1800, 6500) * np.exp(-t * 260) * .5, t0 + d * j / len(lead), .8 + .3 * rng.random(), (-.15, .15)[j % 2])
+        if s.get('keyword'):
+            t, at = T(.5), s.get('at', s['from'] + .25)
+            add(fx, .55 * np.exp(-t * 16) * np.sin(2 * np.pi * (68 * t + 3 * (1 - np.exp(-t * 40)))), at)
+            add(fx, sum(np.sin(2 * np.pi * f * t) for f in (2093, 2637, 3136, 4186)) * np.exp(-t * 9) * np.minimum(t / .03, 1) * .035, at + .03)
+        for j, it in enumerate(s.get('items', [])):
+            t = T(.09)
+            add(fx, .4 * np.exp(-t * 55) * np.sin(2 * np.pi * (420 * t + 1500 * t * t)), it.get('at', s['from'] + .4 + j * .3))
+    elif s.get('from', 0) > .2 and s.get('sound', True):
         n = int(.42 * SR)
         u = np.arange(n) / n
         add(fx, band(rng.standard_normal(n), 300, 3200) * np.sin(np.pi * u) ** 2 * .3, s['from'] - .08, .8, (-.3, .3)[i % 2])

@@ -23,7 +23,7 @@ if a.do == 'new':
     print(f'Made {P}. Put the video in {P / "public"}, change src/edit.json and src/words.json, then run: modern_vox.py check {P}')
     sys.exit()
 
-NEED = {'tag': ['text'], 'headline': [], 'photo': [], 'note': ['text'], 'stamp': ['text'], 'card': ['text'], 'chip': [], 'prompt': ['text'], 'bars': ['items'], 'line': ['points'], 'strip': ['text'], 'cross': []}
+NEED = {'tag': ['text'], 'headline': [], 'photo': [], 'note': ['text'], 'stamp': ['text'], 'card': ['text'], 'chip': [], 'prompt': ['text'], 'bars': ['items'], 'line': ['points'], 'strip': ['text'], 'cross': [], 'stopwatch': [], 'phone': []}
 try:
     E, W = load(P / 'src/edit.json'), load(P / 'src/words.json')
 except (OSError, ValueError) as e:

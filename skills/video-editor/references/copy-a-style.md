@@ -57,6 +57,7 @@ Copy the nearest file from `assets/styles/` and change it.
 | `documentary` | Story, serif titles, slow fades |
 | `explainer` | Teaching and opinion: warm paper, slanted serif lead into one heavy word, amber marker, light chart cards |
 | `numbers` | Results, growth and data: deep blue, see-through cards over the footage, mint numbers that count on the word |
+| `avatar-stage` | Green-screen presenter in a light studio, one giant black or red word per line. Start with `avatar_reel.py new`, see `avatar-reels.md` |
 | `modern-vox` | Editorial collage: grid-paper board above the speaker, cut-outs, charts, burnt-orange words along the seam. Start with `modern_vox.py new`, see `modern-vox.md` |
 
 `motion.in` is seconds for something to arrive, `motion.push` is how far the camera creeps, `motion.type` is slide, rise, slam or fade, `motion.cut` is wipe or hard, `captions.words` is words at a time, `captions.y` is height in percent. A font file goes in `public/` with its name in `fontFile`.
