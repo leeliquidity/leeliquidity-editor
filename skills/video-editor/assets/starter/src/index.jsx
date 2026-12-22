@@ -5,6 +5,7 @@ import {registerRoot, Composition, AbsoluteFill, OffthreadVideo, Img, staticFile
 import EDIT from './edit.json';
 import S from './style.json';
 import WORDS from './words.json';
+import {Stage} from './stage.jsx';
 import {Board, isSplit, faceBox, pct} from './board.jsx';
 
 const fontWait = S.fontFile ? delayRender('font') : null;
@@ -125,7 +126,7 @@ const Slider = ({T, s}) => <Place s={s}>{(k, w) => { // from one number to anoth
   const q = OUT(cl((T - (s.at ?? s.from + 0.3)) / (s.count ?? 1.3))), lo = s.min ?? 0, hi = s.max ?? Math.max(s.start, s.end) * 1.15, v = s.start + (s.end - s.start) * q, x = (100 * (v - lo)) / (hi - lo);
   return <Panel style={{...enter(inn(T, s.from)), width: w, boxSizing: 'border-box', padding: 48 * k}}><Head s={s} k={k} /><div style={{fontSize: Math.min(170, 900 / Math.max(num(s, s.end).length, num(s, s.start).length)) * k, fontWeight: 800, letterSpacing: '-.05em', lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>{num(s, v)}</div>{s.label ? <div style={{fontSize: 42 * k, fontWeight: 600, marginTop: 12 * k, opacity: 0.8}}>{s.label}</div> : null}<div style={{position: 'relative', height: 20 * k, borderRadius: 10 * k, margin: `${46 * k}px ${22 * k}px ${16 * k}px`, background: S.track || 'rgba(128,128,128,.22)'}}><div style={{width: `${x}%`, height: '100%', borderRadius: 10 * k, background: S.accent}} /><div style={{position: 'absolute', left: `${x}%`, top: '50%', width: 52 * k, height: 52 * k, marginLeft: -26 * k, marginTop: -26 * k, borderRadius: '50%', background: '#fff', border: `${9 * k}px solid ${S.accent}`, boxSizing: 'border-box', boxShadow: '0 6px 18px rgba(0,0,0,.35)'}} /></div></Panel>;
 }}</Place>;
-const KIND = {big: Big, side: Side, count: Count, list: List, image: Shot, clip: Clip, phrase: Phrase, bars: Bars, meter: Meter, slider: Slider, board: Board};
+const KIND = {big: Big, side: Side, count: Count, list: List, image: Shot, clip: Clip, phrase: Phrase, bars: Bars, meter: Meter, slider: Slider, board: Board, stage: Stage};
 
 const Scene = ({T, s}) => {
   const K = KIND[s.type], W = S.motion.wipe, a = OUT(cl((T - s.from) / W)), z = OUT(cl((T - s.to + W) / W));

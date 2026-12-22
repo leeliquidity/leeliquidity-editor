@@ -1,0 +1,44 @@
+{
+ "name": "Avatar stage",
+ "look": "Cut-out presenter in a light grey studio, one giant black or red keyword per line with an emoji in the O, graphics on the side they point to",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "bg": "#f4f4f5",
+ "sceneBg": "#f4f4f5",
+ "ink": "#111113",
+ "accent": "#c1121f",
+ "panel": "#ffffff",
+ "radius": 30,
+ "shadow": "0 24px 60px rgba(20,30,60,.16)",
+ "grade": "none",
+ "motion": {
+  "type": "rise",
+  "in": 0.3,
+  "push": 0.02,
+  "wipe": 0.3,
+  "cut": "hard"
+ },
+ "captions": {
+  "show": false,
+  "words": 3,
+  "size": 66,
+  "y": 82,
+  "weight": 700,
+  "color": "#111418",
+  "hitColor": "#ffffff",
+  "shadow": "none",
+  "box": "#ffffff",
+  "hitBox": "#1f5eff"
+ },
+ "stage": {
+  "top": "#f4f4f5",
+  "floor": "#d9dadd",
+  "ink": "#111113",
+  "accent": "#c1121f",
+  "move": 0.45
+ },
+ "board": {
+  "accent": "#c1121f",
+  "ink": "#111113"
+ }
+}

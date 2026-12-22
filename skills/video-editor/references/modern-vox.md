@@ -62,6 +62,8 @@ Every item takes `at` (the second it is said), `x` and `y` (its centre, in perce
 | `prompt` | Message box that types itself | `text`, `type` (seconds) |
 | `strip` | Coloured row, for a list | `text`, `number`, `colour`, `light` |
 | `cross` | Red X drawn over something | |
+| `stopwatch` | Counts up in seconds | `value`, `count` (how long it takes) |
+| `phone` | Phone with their screenshot | `src`, `focus` |
 
 ## What makes it look right
 - One idea per board, three to five things, each landing on its word. Leave space.

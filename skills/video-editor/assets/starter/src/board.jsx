@@ -15,7 +15,7 @@ import S from './style.json';
 
 const B = {canvas: '#f1f1f1', grid: '#e2e2e2', cell: 72, paper: '#e5dfcf', ink: '#141311', accent: '#b7432a', disc: '#1f4fc4', card: '#ffffff', ...(S.board || {})};
 const HEAD = "'BoardHead','Arial Narrow',Impact,sans-serif", SERIF = "'BoardSerif',Georgia,serif", HAND = "'BoardHand',cursive", SANS = "'BoardSans',Arial,sans-serif", MONO = "'BoardMono',monospace";
-if (EDIT.scenes.some((s) => s.type === 'board')) {
+if (EDIT.scenes.some((s) => s.type === 'board' || s.type === 'stage')) {
   const wait = delayRender('board fonts');
   const fonts = [['BoardHead', anton, {}], ['BoardSerif', serif, {style: 'italic'}], ['BoardHand', hand, {weight: '700'}], ['BoardSans', sans5, {weight: '500'}], ['BoardSans', sans8, {weight: '800'}], ['BoardMono', mono, {weight: '400 700'}]]; // own names, so no other style changes
   Promise.all(fonts.map(([n, u, d]) => new FontFace(n, `url(${u})`, d).load().then((f) => document.fonts.add(f)))).then(() => continueRender(wait));
@@ -40,7 +40,7 @@ const torn = (seed) => { // a ragged paper edge, the same on every frame
 };
 const drop = 'drop-shadow(0 14px 18px rgba(30,20,10,.22))';
 
-const KINDS = {
+export const KINDS = {
   tag: ({it, k}) => <span style={{display: 'inline-block', background: it.colour || B.ink, color: '#fff', fontFamily: MONO, fontWeight: 700, fontSize: 24 * k, letterSpacing: '.08em', padding: `${7 * k}px ${14 * k}px`, whiteSpace: 'nowrap'}}>{it.text}</span>,
   headline: ({it, k, W, t}) => { // heavy condensed lines, then the word that matters in slanted serif
     const all = [...(it.lines || []), it.serif || ''], long = Math.max(...all.map((l) => l.length)), f = Math.min((it.size || 120) * k, W / (long * 0.46));
@@ -80,6 +80,11 @@ const KINDS = {
   },
   strip: ({it, k, W}) => <div style={{position: 'relative', width: W, boxSizing: 'border-box', background: it.colour || '#a9b8ee', color: it.light ? '#fff' : B.ink, padding: `${22 * k}px ${30 * k}px`, borderRadius: 8 * k, textAlign: 'left'}}><div style={{fontFamily: HEAD, fontSize: Math.min(62 * k, (W - 120 * k) / (it.text.length * 0.44)), textTransform: 'uppercase', lineHeight: 1.1, whiteSpace: 'nowrap'}}>{it.text}</div>{it.number ? <div style={{position: 'absolute', right: 16 * k, top: 12 * k, fontFamily: MONO, fontWeight: 700, fontSize: 20 * k}}>{it.number}</div> : null}</div>,
   cross: ({it, W, t}) => <svg width={W} height={W} viewBox="0 0 100 100"><path d="M12 12 L88 88" stroke={B.accent} strokeWidth="11" pathLength="1" strokeDasharray="1" strokeDashoffset={1 - ease(t / 0.14)} /><path d="M88 12 L12 88" stroke={B.accent} strokeWidth="11" pathLength="1" strokeDasharray="1" strokeDashoffset={1 - ease((t - 0.12) / 0.14)} opacity={t > 0.12 ? 1 : 0} /></svg>,
+  stopwatch: ({it, k, W, t}) => { // counts up to value seconds, the ring fills with it
+    const v = (it.value || 3) * cl(t / (it.count || 1.4)), q = v / (it.of || it.value || 3);
+    return <svg width={W} height={W * 1.16} viewBox="0 0 200 232" style={{filter: drop}}><rect x="86" y="2" width="28" height="18" rx="6" fill={B.ink} /><rect x="94" y="16" width="12" height="18" fill={B.ink} /><rect x="160" y="38" width="22" height="12" rx="5" fill={B.ink} transform="rotate(45 171 44)" /><circle cx="100" cy="130" r="96" fill={B.ink} /><circle cx="100" cy="130" r="82" fill="#fff" /><circle cx="100" cy="130" r="70" fill="none" stroke="#e4e4e6" strokeWidth="12" /><circle cx="100" cy="130" r="70" fill="none" stroke={B.accent} strokeWidth="12" pathLength="1" strokeDasharray={`${q} 1`} transform="rotate(-90 100 130)" opacity={q > 0.002 ? 1 : 0} /><text x="100" y="148" textAnchor="middle" fontFamily={SANS} fontWeight="800" fontSize="50" fill={B.ink}>{v.toFixed(1)}</text></svg>;
+  },
+  phone: ({it, k, W}) => <div style={{width: W, height: W * 2.02, boxSizing: 'border-box', background: '#111113', borderRadius: W * 0.15, padding: W * 0.035, filter: drop}}><div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden', borderRadius: W * 0.12, background: '#e9e9ec', display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: MONO, fontSize: 24 * k, color: B.ink}}>{it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: it.focus || '50% 0%'}} /> : it.label || 'YOUR SCREENSHOT'}</div></div>,
 };
 
 export const Board = ({T, s}) => {

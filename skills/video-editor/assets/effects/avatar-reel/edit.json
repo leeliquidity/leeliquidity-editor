@@ -1,0 +1,11 @@
+{
+  "video": "", "cutout": "", "width": 1080, "height": 1920, "fps": 60, "duration": 10,
+  "avatar": {"scale": 0.82, "shift": 17, "y": 0},
+  "highlight": [], "shots": [],
+  "scenes": [
+    {"type": "stage", "from": 0, "to": 2.4, "why": "the hook", "lead": "you only get", "keyword": "SECONDS", "emoji": "⏱️", "at": 0.7, "zoom": 1.1},
+    {"type": "stage", "from": 2.4, "to": 5, "why": "shows the time running out", "lead": "so before they", "keyword": "SCROLL", "emoji": "👀", "red": true, "at": 3.1, "side": "right", "items": [{"kind": "stopwatch", "at": 3.4, "value": 3, "w": 34, "y": 44}]},
+    {"type": "stage", "from": 5, "to": 7.6, "why": "the answer", "lead": "say the best", "keyword": "PROOF", "emoji": "✅", "at": 5.8, "side": "left", "items": [{"kind": "phone", "at": 6, "label": "YOUR SCREENSHOT", "w": 30, "y": 47}]},
+    {"type": "stage", "from": 7.6, "to": 10, "why": "the close", "lead": "then keep it", "keyword": "SHORT", "emoji": "🙂", "red": true, "at": 8.3, "zoom": 1.1}
+  ]
+}
