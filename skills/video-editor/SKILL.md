@@ -1,5 +1,5 @@
 ---
-name: vsl-video-editor
+name: video-editor
 description: Full video editor for sales videos (VSLs), YouTube and course videos, ads, Reels, Shorts and TikToks. Interviews the person, asks for reference videos and voice messages, copies any editing style or a batch of them, cuts dead silence, retakes and filler words, edits real footage, or makes the whole video without filming using HeyGen avatars or lip-sync, ElevenLabs voices and AI-generated clips. Includes guided setup, 160+ companion skills with a skill finder, helper agents, platform specs, quality checks, a video watcher, and a memory that learns from all feedback. Use whenever someone wants to edit, cut, caption, restyle, export or make a video, says "edit my VSL", "make it look like this reel", "I don't want to record", "make me an AI avatar", "turn my script into a video", "add captions, B-roll or music", "cut out the silence", "watch this video", "find a skill for this", "improve my system", or sends raw footage, a script or a reference link, even if they never say the word skill.
 ---
 

@@ -1,4 +1,4 @@
-# VSL Video Editor
+# Video Editor
 
 A whole edit team inside Claude. It watches your reference videos frame by frame, copies the editing style, and builds captions, cuts, graphics, music and sound. It can make the whole video without you filming, using ElevenLabs and HeyGen. It works with your other agents and remembers what you like.
 
@@ -17,14 +17,14 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 
 ## Install
 
-**Claude app:** download [`vsl-video-editor.skill`](https://github.com/leeliquidity/leeliquidity-editor/raw/main/vsl-video-editor.skill) and upload it where you manage skills in Claude's settings.
+**Claude app:** download [`video-editor.skill`](https://github.com/leeliquidity/leeliquidity-editor/raw/main/video-editor.skill) and upload it where you manage skills in Claude's settings.
 
 **Claude Code:** run these one at a time.
 ```bash
 claude plugin marketplace add leeliquidity/leeliquidity-editor
 ```
 ```bash
-claude plugin install vsl-video-editor@leeliquidity-editor
+claude plugin install video-editor@leeliquidity-editor
 ```
 
 Start a new chat and say **"edit my video"**. It walks you through the rest.
