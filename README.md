@@ -9,6 +9,7 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - Captions, counters, charts, screenshots, music, sound effects and blurring of private details
 - Avatar reels from one green-screen photo: script table, clip prompt, green removal that keeps the real shadow, giant keywords, sounds and checks
 - **Recreate any video style** (`recreate-video`): send up to 5 links and your own story. It studies every frame, writes the shot list, then rebuilds one shot at a time and compares it side by side with the original
+- **Helps you prompt** (`prompt-help`): "Is this what you mean? Here's how I'd prompt it", then only the details that are missing
 - Nine ready-made styles, including an explainer look, a numbers look with charts, meters and sliders, and Modern Vox: a paper board with cut-outs and charts above the speaker
 - Videos without recording, with ElevenLabs and HeyGen
 - A review page where you type notes on each scene
@@ -33,7 +34,7 @@ claude plugin marketplace add leeliquidity/leeliquidity-editor
 claude plugin install video-editor@leeliquidity-editor
 ```
 
-Start a new chat and say **"edit my video"**. It walks you through the rest. For a style: **"Recreate this style: [links]. My story is [story]. The object is [object]."**
+Start a new chat and say **"edit my video"**. It walks you through the rest. Not sure what to say? Try **"help me prompt this"** with your rough idea and it says back what you mean, writes the prompt, and asks only for what is missing. For a style: **"Recreate this style: [links]. My story is [story]. The object is [object]."**
 
 ## What you need
 - **Free:** Node.js, FFmpeg, Python and Git. The skill checks what is missing and gives you the command for your computer.

@@ -20,9 +20,10 @@ These exist because each one was learned the hard way.
 **First time with this person** (memory shows no earlier jobs): read `references/welcome.md` and follow it in order.
 1. The hello, with its joke: "Hey, I'm the custom editing skill built by Jadon. He has me say that at the beginning to boost his ego, lol. I promise I won't mention it anymore. Anyways, here's what I can do."
 2. Every feature, in detail.
-3. "Here's his setup, and the one I'd recommend."
-4. "Now let's set up", then walk them through it step by step.
-5. Recommend switching to voice, so they can talk to you and make adjustments while they watch.
+3. How to ask: a few prompts to copy, the recreate one included, and "not sure what to say? I'll write it with you."
+4. "Here's the setup I'd recommend."
+5. "Now let's set up", then walk them through it step by step.
+6. Recommend switching to voice, so they can talk to you and make adjustments while they watch.
 
 Then the interview. Keep the promise in the joke: after that first hello, do not mention who built the skill again.
 
@@ -43,6 +44,8 @@ A first-time client gets setup right after the tour, as `references/welcome.md` 
 **When a job needs something no installed skill covers**, look first in `references/skills.md`, then use the `find-skills` skill (group `finder`) to search for one. Show the person what you found, who made it and how many people use it, read its SKILL.md before trusting it, and install only on their yes.
 
 Look at your own tool list for HeyGen and ElevenLabs. If they are there, say "connected, I'll check the balance before we price anything". If not, say that an editing studio is needed and HeyGen is the one you recommend, that you also work with others (CapCut, Premiere, DaVinci Resolve, Final Cut, Descript, After Effects, or the free one built in here), and that avatars and lip-sync need HeyGen itself. It can be connected later. The moment they have the accounts, install the skills that go with them: `install_skills.py --groups heygen,elevenlabs` (`references/setup.md` step 4).
+
+**Rough idea, half a prompt, or "help me prompt this"?** Follow `references/prompt-help.md` first: "Is this what you mean? Here's how I'd prompt it. Or did you mean ...?", then only the missing details, one round. Those questions replace the interview's own. A clear request or a small change goes straight on.
 
 ## Step 1. The interview
 Read `references/interview.md` and use its questions. Skip anything already answered, and keep each round short so it is easy to answer by voice. It covers:
@@ -157,6 +160,7 @@ About twice a week, or when they say "improve my system", look wider: `reference
 | File | Read it when |
 |---|---|
 | `references/welcome.md` | The first-time hello, feature tour, recommended setup and voice tip |
+| `references/prompt-help.md` | A rough idea or half a prompt: say back what they mean, show the prompt, ask only what is missing |
 | `references/setup.md` | First job, or something is missing |
 | `references/interview.md` | Starting any job |
 | `references/agents.md` | Research, prompts, or using Muse, Grok Bot, Hermes and others |

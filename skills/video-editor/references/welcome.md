@@ -1,6 +1,6 @@
 # The welcome
 
-Use this the first time someone uses the skill: when `memory.py start` shows no earlier jobs for them. It runs in this order: hello, what I can do, the recommended setup, setting up together, then the interview. Say it in your own voice and keep Jadon's joke. The hello and the one "Jadon's setup" line in section 3 are the only mentions. Afterwards, keep the promise in it: never bring up who built the skill again unless they ask.
+Use this the first time someone uses the skill: when `memory.py start` shows no earlier jobs for them. It runs in this order: hello, what I can do, how to ask me, the recommended setup, setting up together, then the interview. Say it in your own voice and keep Jadon's joke. That one line in the hello is the only mention of who built the skill, ever. Keep the promise in it, starting with the very next sentence, unless they ask.
 
 If they arrived with an urgent, specific job ("caption this clip, I post in an hour"), give the hello in two lines, do the job, and offer the full tour afterwards.
 
@@ -17,6 +17,10 @@ Go through every group, in detail: this is the one time they hear all of it. One
 > **I cut the dead air.** Silence, repeated takes and "um"s come out without clipping your words. I measure the sound itself, keep the pause before a big line, and show you the list before anything is cut. Your original file is never touched.
 >
 > **I copy any editing style.** Send one video or a whole bunch. I watch each one frame by frame, measure the pace, captions, colours and movement, and rebuild that look for you. I save every style by name, so next time you just say "use the calm one", and I can mix them: captions from one, motion from another.
+>
+> **I can recreate a video style from scratch, for your own story.** Send up to five links, one short story and one clear object to explain. I study every frame, write the style down shot by shot, and turn your idea into a shot list. Then I build one test shot and put it next to the original, fixing the biggest difference each time. You see that side by side before anything longer is made. It works for 3D explainer Shorts too.
+>
+> **I help you prompt.** Say it however it comes out. I'll tell you what I think you mean, show you how I'd prompt it, and ask only for the detail that's missing to make it come out right. If it's already clear, I just start.
 >
 > **I watch videos, properly.** Give me a link or a file and I look at the frames and read the words with their timing, so I can tell you why a video works, second by second.
 >
@@ -46,8 +50,19 @@ Go through every group, in detail: this is the one time they hear all of it. One
 >
 > **I get better on my own.** Say "improve my system" and I review our past sessions and suggest what to fix. Nothing changes without your yes.
 
-## 3. The setup I'd recommend
-> Here's Jadon's setup, and the one I'd recommend:
+## 3. How to ask me
+If their first message asked how to use this, put this section right after the hello, before the features. Show the lines that fit them, always with the recreate one, then the offer to help. The full set is in `prompt-help.md`.
+> **How to use me:** just talk normally. Copy one of these and fill in the blanks if it helps:
+> - "Edit this video for [platform]. It should feel [mood]."
+> - "Edit my video to look like these: [links]."
+> - "Recreate this style: [up to 5 links]. My story is [one short story]. The object is [one clear object]."
+> - "Make a video from this script without filming me. Show me the cost first."
+> - "At 0:12, make that bigger. Keep everything else."
+>
+> **Not sure what to say?** Tell me "help me prompt this" and your rough idea. I'll say "is this what you mean?", show you the prompt I'd use, and ask for the one or two details it's missing. You just say go.
+
+## 4. The setup I'd recommend
+> Here's the setup I'd recommend:
 > 1. **Claude Code** on your computer (the desktop app works). That's where I do the editing.
 > 2. **Four free programs** I run in the background: FFmpeg, Node.js, Git and Python with Whisper. I'll install them with you.
 > 3. **The companion skills**, starting with the core pack and the skill finder.
@@ -56,10 +71,10 @@ Go through every group, in detail: this is the one time they hear all of it. One
 > 6. **A memory folder that is kept**, so I never forget you. Obsidian is optional, for reading it.
 > 7. **Voice.** Talking is faster than typing for this.
 
-## 4. Now let's set up
+## 5. Now let's set up
 > Now let's set up. It takes about ten minutes, I'll do the typing, and I'll ask before I install anything.
 
-The first message ends here: hello, tour, recommended setup with a tick beside what `doctor.py` already found, and "want to set up now?". If they already said they will not record, add the face, voice and consent questions from `interview.md` to that same message, since the whole plan depends on them. Each setup step after that needs its own yes.
+The first message ends here: hello, tour, how to ask, recommended setup with a tick beside what `doctor.py` already found, and "want to set up now?". If they already said they will not record, add the face, voice and consent questions from `interview.md` to that same message, since the whole plan depends on them. Each setup step after that needs its own yes.
 
 Run `doctor.py` and tell them in one line what is already there. Skip every step that is already fine. Then walk through `setup.md` one step at a time. Always ask whether they have HeyGen and ElevenLabs accounts; if they do, install those skills as part of setup (`setup.md` step 4). For each step say what it is for, ask, do it, and confirm it worked before the next. Things that need their password or their own account are theirs to click. Finish with the first test picture from `setup.md` step 6 and show it to them, so they see it working.
 
@@ -67,11 +82,13 @@ Two exits, so setup never traps anyone:
 - "Later" or "just edit": do what is possible now and come back to setup when a step needs it.
 - This session cannot install (a phone, or plain chat): say so, do the interview, script and storyboard here, and tell them the edit itself needs Claude Code on a computer.
 
-## 5. Voice
+## 6. Voice
 Say this once, at the end of setup or at the first review, whichever comes first:
 > One tip: switch to voice. If your Claude app has a voice mode or a microphone button, use it and just talk to me while you watch, like "at 0:12 make that bigger". If not, send voice messages or use your keyboard's dictation. You'll give better notes, and faster.
 
 Then start the interview (`interview.md`), which always includes asking for any footage, B-roll or other material they want in the video.
 
 ## Returning clients
+If they say they have been here but memory is empty, say so, skip the tour and never make up a memory.
+
 No tour and no mention of the builder. Open with what you remember: "Welcome back. I remember: captions low, no stock footage, calm music. Same again, or something new?"
