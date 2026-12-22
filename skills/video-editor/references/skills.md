@@ -23,6 +23,7 @@ Install a group with `install_skills.py --groups NAME`. Repo, tested commit and 
 | Sharpen the plan | `grilling`, `brainstorming` |
 | Research | `research`, `last30days` |
 | Launch film, product update or ad made from motion design | `cinetic-studio`; `cinetic` for its ready-made Remotion parts |
+| Recreate a reference video's style for a new story, 3D explainer Shorts included | `recreate-video`, comes with this editor, free |
 | Match a reference as closely as possible over many rounds | `cook` |
 | A long job that must not come back half done | `unlazy` |
 | Product or website promo | `brag`, `Barty-Bart__explainer-high-energy` |

@@ -167,6 +167,7 @@ About twice a week, or when they say "improve my system", look wider: `reference
 | `references/looks.md` | Layouts, captions, motion, colour, sounds, which picture for which line |
 | `references/avatar-reels.md` | An avatar reel: green-screen photo or clips, giant keywords with an emoji in the O, graphics where the hand points |
 | `references/modern-vox.md` | "Modern Vox", "Vox style", split screen with a paper board, cut-outs and charts above the speaker |
+| the `recreate-video` skill (same maker) | "Recreate this video or style for my story": studies up to 5 references at 30 fps, then rebuilds and matches one shot at a time |
 | `references/playbook.md` | Building any edit, long or short |
 | `references/craft.md` | Editing basics: cut types, rhythm, sound, colour, speed, what to leave alone |
 | `references/platforms.md` | The safeguards for each platform, sizes, safe areas, export, posting, music rules, reading the numbers after posting |

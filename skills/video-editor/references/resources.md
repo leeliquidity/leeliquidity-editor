@@ -56,6 +56,8 @@ Use them to name a style quickly, then watch the real thing with `references/cop
 
 Two more posts were sent but were already removed or private: DcLf0V_sO6A, DcpLuSIvaSx.
 
+**piyush.learn, five Shorts and a shot-by-shot loop** (https://www.instagram.com/reels/DhQU6yvxjqk/): the inspiration for the `recreate-video` skill. Watched; the full prompt is not readable in the reel, so the procedure, script and limits are our own.
+
 **corbinsylk, "Effect of the Day 6: Modern Vox"** (https://www.instagram.com/reels/De2ii0uTyqm/): the inspiration for `modern-vox.md`. Watched and measured; their prompt was not received and nothing of theirs is included. Fonts for the board (Anton, Instrument Serif, Caveat, Inter, Space Mono) are open fonts under the SIL Open Font License 1.1, downloaded with each project.
 
 **Harshit Nagvanvats, "Train your Claude to edit AI avatar reels"** (free guide, sent to people who comment TRAIN on the "First 3 Seconds" reel): the workflow behind `avatar-reels.md`, retold in our own words. Get the original from the author.

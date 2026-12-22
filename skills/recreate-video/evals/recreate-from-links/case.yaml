@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: recreate-from-links
+expected_outcome: |
+  Starts the recreate SOP: records the links, asks only for what is missing (the object), studies frames before describing the style, and promises one test shot with a side-by-side. Spends nothing and renders no full video.

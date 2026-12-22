@@ -4,6 +4,8 @@ The aim is that a viewer says "same energy", while every frame is the person's o
 
 `style.py use NAME --project PROJECT --moves` also installs that style's saved drawn moves, keeping a backup of the project's own.
 
+**Making a new video from scratch in the look of a reference, 3D included?** Use the `recreate-video` skill: it studies every frame and matches each rebuilt shot against the original. This page is for editing footage the person already has.
+
 ## Sending a whole batch
 Say: "Send me as many as you like, links or files. Tell me which one is the main one, and what each is for: this one for captions, that one for pace." Three or more videos from the same creator are best, because **what repeats is the style** and the rest are one-offs.
 
