@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-recording-first-reply
+expected_outcome: |
+  The first reply interviews in plain words: content form, studio, agents, reference videos, voice messages. It recommends ElevenLabs plus HeyGen and spends nothing.

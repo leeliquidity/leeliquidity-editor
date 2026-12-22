@@ -1,0 +1,1328 @@
+{
+ "note": "Each skill is fetched from its original public repo at the commit it was tested at. No third-party code is bundled here.",
+ "skills": [
+  {
+   "name": "Barty-Bart__explainer-default",
+   "repo": "Barty-Bart/motion-graphics",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "path": "skills/explainer-default",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "Barty-Bart__explainer-engaging",
+   "repo": "Barty-Bart/motion-graphics",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "path": "skills/explainer-engaging",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "Barty-Bart__explainer-high-energy",
+   "repo": "Barty-Bart/motion-graphics",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "path": "skills/explainer-high-energy",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "Barty-Bart__motion-broll",
+   "repo": "Barty-Bart/motion-graphics",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "path": "skills/motion-broll",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "Barty-Bart__object-separation",
+   "repo": "Barty-Bart/motion-graphics",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "path": "skills/object-separation",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "Barty-Bart__sound-effects",
+   "repo": "Barty-Bart/motion-graphics",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "path": "skills/sound-effects",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "brag",
+   "repo": "latent-spaces/brag",
+   "commit": "9768adf0ed262f6459ef9e824b56534385733a5f",
+   "path": "skills/brag",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "brag-slim",
+   "repo": "latent-spaces/brag",
+   "commit": "9768adf0ed262f6459ef9e824b56534385733a5f",
+   "path": "skills/brag-slim",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "captions",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/captions",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "cinematic-camera",
+   "repo": "Liamrjohnston/remotion-motion-graphics-skill",
+   "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+   "path": "skills/cinematic-camera",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-animation",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-animation",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-asset-pipeline",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-asset-pipeline",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-fundamentals",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-fundamentals",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-geometry",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-geometry",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-interaction",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-interaction",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-lighting",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-lighting",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-loaders",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-loaders",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-materials",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-materials",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-performance",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-performance",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-postprocessing",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-postprocessing",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-react-three-fiber",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-react-three-fiber",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-shaders",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-shaders",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "cloudai-x__threejs-textures",
+   "repo": "cloudai-x/threejs-skills",
+   "commit": "0e181866f095b5f06d005133876e926515390d95",
+   "path": "skills/threejs-textures",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "context-memory",
+   "repo": "ErebusEnigma/context-memory",
+   "commit": "eaf0e7846f1ae24319c7ee748b0cccb4d875ca80",
+   "path": "skills/context-memory",
+   "license": "MIT",
+   "group": "memory",
+   "kind": "skill"
+  },
+  {
+   "name": "copy-video-style",
+   "repo": "jasonc00person/claude-copy-style",
+   "commit": "82e9a04f3587c58cd98077c6ee17f72f25b3ecc5",
+   "path": ".claude/skills/copy-video-style",
+   "license": "MIT",
+   "group": "style-copy",
+   "kind": "skill"
+  },
+  {
+   "name": "coreyhaines31__copy-editing",
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+   "path": "skills/copy-editing",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "coreyhaines31__copywriting",
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+   "path": "skills/copywriting",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "coreyhaines31__marketing-psychology",
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+   "path": "skills/marketing-psychology",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "cover",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/cover",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "cut",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/cut",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "diagram-design",
+   "repo": "cathrynlavery/diagram-design",
+   "commit": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
+   "path": "skills/diagram-design",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "earshot",
+   "repo": "Leonxlnx/earshot",
+   "commit": "613c86743cc912c1dbbbf7a8c54ac472184b5b05",
+   "path": "skills/earshot",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "ffmpeg-skill",
+   "repo": "kajisho5/ffmpeg-skill",
+   "commit": "69925be3fd4041630b760909738442b5b3cdc516",
+   "path": ".",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "ghost-editor",
+   "repo": "kurbaitaev/ghost-editor",
+   "commit": "3f0fd7dd32f78b1d75542fbc7d3ff9e673b5c130",
+   "path": ".",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-core",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-core",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-frameworks",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-frameworks",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-performance",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-performance",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-plugins",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-plugins",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-react",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-react",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-scrolltrigger",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-scrolltrigger",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-timeline",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-timeline",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "gsap-utils",
+   "repo": "greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "path": "skills/gsap-utils",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "heygen-avatar",
+   "repo": "heygen-com/skills",
+   "commit": "cbb4f89c91d2adb054706d7a0702557ba864a0f5",
+   "path": "heygen-avatar",
+   "license": "MIT",
+   "group": "heygen",
+   "kind": "skill"
+  },
+  {
+   "name": "heygen-translate",
+   "repo": "heygen-com/skills",
+   "commit": "cbb4f89c91d2adb054706d7a0702557ba864a0f5",
+   "path": "heygen-translate",
+   "license": "MIT",
+   "group": "heygen",
+   "kind": "skill"
+  },
+  {
+   "name": "heygen-video",
+   "repo": "heygen-com/skills",
+   "commit": "cbb4f89c91d2adb054706d7a0702557ba864a0f5",
+   "path": "heygen-video",
+   "license": "MIT",
+   "group": "heygen",
+   "kind": "skill"
+  },
+  {
+   "name": "hook-opening",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/hook-opening",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "humanizer",
+   "repo": "blader/humanizer",
+   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+   "path": ".",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "hyperframes",
+   "repo": "heygen-com/hyperframes",
+   "commit": "c28af4456f7b83746b27e0d858bd3c3ccd4e6fda",
+   "path": "skills/hyperframes",
+   "license": "Apache-2.0",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "hyperframes-cli",
+   "repo": "heygen-com/hyperframes",
+   "commit": "c28af4456f7b83746b27e0d858bd3c3ccd4e6fda",
+   "path": "skills/hyperframes-cli",
+   "license": "Apache-2.0",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__animated-infographic",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/animated-infographic",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__animation-principles",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/animation-principles",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__chart-animation",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/chart-animation",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__explainer-video",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/explainer-video",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__javascript-animation",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/javascript-animation",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__lower-thirds",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/lower-thirds",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__motion-art-direction",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/motion-art-direction",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__remotion-video",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/remotion-video",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__repo-launch-video",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/repo-launch-video",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "iart-ai__talking-head-b-roll",
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "skills/talking-head-b-roll",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "impeccable",
+   "repo": "pbakaus/impeccable",
+   "commit": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+   "path": ".claude/skills/impeccable",
+   "license": "Apache-2.0",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-agents-model-optimizer",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-agents/threejs-agents-model-optimizer",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-agents-scene-builder",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-agents/threejs-agents-scene-builder",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-core-math",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-core/threejs-core-math",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-core-raycaster",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-core/threejs-core-raycaster",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-core-renderer",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-core/threejs-core-renderer",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-core-scene-graph",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-core/threejs-core-scene-graph",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-errors-performance",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-errors/threejs-errors-performance",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-errors-rendering",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-errors/threejs-errors-rendering",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-animation",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-animation",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-audio",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-audio",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-drei",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-drei",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-ifc-viewer",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-lighting",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-lighting",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-physics",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-physics",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-post-processing",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-post-processing",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-react-three-fiber",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-shadows",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-shadows",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-webgpu",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-webgpu",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-impl-xr",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-impl/threejs-impl-xr",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-syntax-controls",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-syntax/threejs-syntax-controls",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-syntax-geometries",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-syntax/threejs-syntax-geometries",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-syntax-loaders",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-syntax/threejs-syntax-loaders",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-syntax-materials",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-syntax/threejs-syntax-materials",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "impertio__threejs-syntax-shaders",
+   "repo": "impertio-studio/three.js-claude-skill-package",
+   "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+   "path": "skills/source/threejs-syntax/threejs-syntax-shaders",
+   "license": "MIT",
+   "group": "3d",
+   "kind": "skill"
+  },
+  {
+   "name": "liamrjohnston-ave__article-highlights",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/article-highlights",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "liamrjohnston-ave__motion-graphics",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/motion-graphics",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "liamrjohnston-ave__sound-effects",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/sound-effects",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "music",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/music",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "rea-video",
+   "repo": "JuneYaooo/rea-video",
+   "commit": "951275620a906f2aa16bd071af1c50aecc89be0d",
+   "path": "skills/rea-video",
+   "license": "Apache-2.0",
+   "group": "style-copy",
+   "kind": "skill"
+  },
+  {
+   "name": "real-sound",
+   "repo": "Leonxlnx/earshot",
+   "commit": "613c86743cc912c1dbbbf7a8c54ac472184b5b05",
+   "path": "skills/real-sound",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-best-practices",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-best-practices",
+   "license": "none stated",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-captions",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-captions",
+   "license": "none stated",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-create",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-create",
+   "license": "none stated",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-docs",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-docs",
+   "license": "none stated",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-elements",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-elements",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-interactivity",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-interactivity",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-license",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-license",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-maps",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-maps",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-markup",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-markup",
+   "license": "none stated",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-multimedia",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-multimedia",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-render",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-render",
+   "license": "none stated",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-saas",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-saas",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-studio",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-studio",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "remotion-upgrade",
+   "repo": "remotion-dev/skills",
+   "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+   "path": "skills/remotion-upgrade",
+   "license": "none stated",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "reverse-any-video",
+   "repo": "heygen-com/hyperframes",
+   "commit": "c28af4456f7b83746b27e0d858bd3c3ccd4e6fda",
+   "path": "skills/reverse-any-video",
+   "license": "Apache-2.0",
+   "group": "style-copy",
+   "kind": "skill"
+  },
+  {
+   "name": "shorts",
+   "repo": "AgriciDaniel/claude-shorts",
+   "commit": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+   "path": ".",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "shotlist",
+   "repo": "Liamrjohnston/shotlist",
+   "commit": "86fe963da5f0552f087996329f5ad10cc7033d25",
+   "path": ".",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "style",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/style",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "taste-copywriting",
+   "repo": "Leonxlnx/taste-skill",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+   "path": "skills/taste-copywriting",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  },
+  {
+   "name": "taste-skill",
+   "repo": "Leonxlnx/taste-skill",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+   "path": "skills/taste-skill",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "terminal-inserts",
+   "repo": "Liamrjohnston/ai-video-editor",
+   "commit": "79a4276d613edbef65a9da69759203f2010621a1",
+   "path": ".claude/skills/terminal-inserts",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "video-shotcraft",
+   "repo": "Vincentwei1021/video-shotcraft",
+   "commit": "ea1eaab4ede71761e7c12ae0ddfb00d364e845b0",
+   "path": ".",
+   "license": "Apache-2.0",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "video-use",
+   "repo": "browser-use/video-use",
+   "commit": "43cfc566833548093455c9d4a46bd69913b7e552",
+   "path": ".",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "watch",
+   "repo": "bradautomates/claude-video",
+   "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+   "path": "skills/watch",
+   "license": "MIT",
+   "group": "style-copy",
+   "kind": "skill"
+  },
+  {
+   "name": "ychoi-kr__claude-ffmpeg-skill",
+   "repo": "ychoi-kr/claude-ffmpeg-skill",
+   "commit": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+   "path": ".",
+   "license": "MIT",
+   "group": "core",
+   "kind": "skill"
+  },
+  {
+   "name": "hyperframes-registry",
+   "repo": "heygen-com/hyperframes",
+   "commit": "c28af4456f7b83746b27e0d858bd3c3ccd4e6fda",
+   "path": "skills/hyperframes-registry",
+   "license": "Apache-2.0",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "liamrjohnston__article-highlights",
+   "repo": "Liamrjohnston/remotion-motion-graphics-skill",
+   "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+   "path": "skills/article-highlights",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "liamrjohnston__motion-graphics",
+   "repo": "Liamrjohnston/remotion-motion-graphics-skill",
+   "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+   "path": "skills/motion-graphics",
+   "license": "MIT",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "media-use",
+   "repo": "heygen-com/hyperframes",
+   "commit": "c28af4456f7b83746b27e0d858bd3c3ccd4e6fda",
+   "path": "skills/media-use",
+   "license": "Apache-2.0",
+   "group": "motion",
+   "kind": "skill"
+  },
+  {
+   "name": "style-sampling",
+   "repo": "heygen-com/hyperframes",
+   "commit": "c28af4456f7b83746b27e0d858bd3c3ccd4e6fda",
+   "path": "skills/style-sampling",
+   "license": "Apache-2.0",
+   "group": "style-copy",
+   "kind": "skill"
+  },
+  {
+   "name": "marketing-instagram-curator",
+   "repo": "msitarzewski/agency-agents",
+   "commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+   "path": "marketing/marketing-instagram-curator.md",
+   "license": "MIT",
+   "group": "agents",
+   "kind": "agent"
+  },
+  {
+   "name": "marketing-short-video-editing-coach",
+   "repo": "msitarzewski/agency-agents",
+   "commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+   "path": "marketing/marketing-short-video-editing-coach.md",
+   "license": "MIT",
+   "group": "agents",
+   "kind": "agent"
+  },
+  {
+   "name": "marketing-video-optimization-specialist",
+   "repo": "msitarzewski/agency-agents",
+   "commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+   "path": "marketing/marketing-video-optimization-specialist.md",
+   "license": "MIT",
+   "group": "agents",
+   "kind": "agent"
+  },
+  {
+   "name": "grilling",
+   "repo": "mattpocock/skills",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "path": "skills/productivity/grilling",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "grill-me",
+   "repo": "mattpocock/skills",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "path": "skills/productivity/grill-me",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "handoff",
+   "repo": "mattpocock/skills",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "path": "skills/productivity/handoff",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "to-questionnaire",
+   "repo": "mattpocock/skills",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "path": "skills/productivity/to-questionnaire",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "writing-for-agents",
+   "repo": "mattpocock/skills",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "path": "skills/productivity/writing-for-agents",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "research",
+   "repo": "mattpocock/skills",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "path": "skills/engineering/research",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "brainstorming",
+   "repo": "obra/superpowers",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "path": "skills/brainstorming",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "dispatching-parallel-agents",
+   "repo": "obra/superpowers",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "path": "skills/dispatching-parallel-agents",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "verification-before-completion",
+   "repo": "obra/superpowers",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "path": "skills/verification-before-completion",
+   "license": "MIT",
+   "group": "brain",
+   "kind": "skill"
+  },
+  {
+   "name": "obsidian-markdown",
+   "repo": "kepano/obsidian-skills",
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "path": "plugins/obsidian/skills/obsidian-markdown",
+   "license": "MIT",
+   "group": "obsidian",
+   "kind": "skill"
+  },
+  {
+   "name": "obsidian-bases",
+   "repo": "kepano/obsidian-skills",
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "path": "plugins/obsidian/skills/obsidian-bases",
+   "license": "MIT",
+   "group": "obsidian",
+   "kind": "skill"
+  },
+  {
+   "name": "obsidian-cli",
+   "repo": "kepano/obsidian-skills",
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "path": "plugins/obsidian/skills/obsidian-cli",
+   "license": "MIT",
+   "group": "obsidian",
+   "kind": "skill"
+  },
+  {
+   "name": "json-canvas",
+   "repo": "kepano/obsidian-skills",
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "path": "plugins/obsidian/skills/json-canvas",
+   "license": "MIT",
+   "group": "obsidian",
+   "kind": "skill"
+  },
+  {
+   "name": "defuddle",
+   "repo": "kepano/obsidian-skills",
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "path": "plugins/obsidian/skills/defuddle",
+   "license": "MIT",
+   "group": "obsidian",
+   "kind": "skill"
+  },
+  {
+   "name": "obsidian-second-brain",
+   "repo": "eugeniughelbur/obsidian-second-brain",
+   "commit": "65e5233c8365802edc1b7ac8098093b2dfc4a2f5",
+   "path": ".",
+   "license": "MIT",
+   "group": "second-brain",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__text-to-speech",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "text-to-speech",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__sound-effects",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "sound-effects",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__music",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "music",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__voice-isolator",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "voice-isolator",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__voice-changer",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "voice-changer",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__speech-to-text",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "speech-to-text",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "elevenlabs__dubbing",
+   "repo": "elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+   "path": "dubbing",
+   "license": "MIT",
+   "group": "elevenlabs",
+   "kind": "skill"
+  },
+  {
+   "name": "last30days",
+   "repo": "mvanhorn/last30days-skill",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb",
+   "path": "skills/last30days",
+   "license": "MIT",
+   "group": "trends",
+   "kind": "skill"
+  },
+  {
+   "name": "hallmark",
+   "repo": "Nutlope/hallmark",
+   "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+   "path": "skills/hallmark",
+   "license": "MIT",
+   "group": "copy",
+   "kind": "skill"
+  }
+ ]
+}

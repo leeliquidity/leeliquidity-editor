@@ -1,0 +1,31 @@
+{
+ "name": "Documentary",
+ "look": "Serif titles, muted colour, slow fades and pushes",
+ "font": "'Instrument Serif',Georgia,'Times New Roman',serif",
+ "fontFile": "",
+ "bg": "#14110d",
+ "sceneBg": "#1a1611",
+ "ink": "#f3ead9",
+ "accent": "#d9a441",
+ "panel": "#262019",
+ "radius": 6,
+ "shadow": "0 30px 70px rgba(0,0,0,.5)",
+ "grade": "sepia(.12) saturate(.75) contrast(1.05)",
+ "motion": {
+  "type": "fade",
+  "in": 0.6,
+  "push": 0.05,
+  "wipe": 0.5,
+  "cut": "wipe"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 64,
+  "y": 84,
+  "weight": 500,
+  "color": "#f3ead9",
+  "hitColor": "#d9a441",
+  "shadow": "0 4px 24px rgba(0,0,0,.55)"
+ }
+}

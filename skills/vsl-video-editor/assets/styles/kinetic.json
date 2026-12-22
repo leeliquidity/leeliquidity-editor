@@ -1,0 +1,33 @@
+{
+ "name": "Kinetic",
+ "look": "Big uppercase words that slam in, fast cuts, yellow hit word",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "bg": "#000000",
+ "sceneBg": "#0a0a0a",
+ "ink": "#ffffff",
+ "accent": "#ffd60a",
+ "panel": "#1c1c1c",
+ "radius": 10,
+ "shadow": "0 20px 50px rgba(0,0,0,.6)",
+ "grade": "contrast(1.1) saturate(1.05)",
+ "motion": {
+  "type": "slam",
+  "in": 0.12,
+  "push": 0.06,
+  "wipe": 0.12,
+  "cut": "wipe"
+ },
+ "captions": {
+  "show": true,
+  "words": 2,
+  "size": 94,
+  "y": 80,
+  "weight": 900,
+  "color": "#fff",
+  "hitColor": "#ffd60a",
+  "shadow": "0 0 6px #000,0 6px 26px #000",
+  "upper": true,
+  "wordByWord": true
+ }
+}

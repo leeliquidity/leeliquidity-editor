@@ -1,0 +1,32 @@
+{
+ "name": "Editorial dark",
+ "look": "Near-black, one warm red, large light type with one heavy word, slow camera",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "bg": "#080809",
+ "sceneBg": "#0d0d0f",
+ "ink": "#ffffff",
+ "accent": "#ff4b2e",
+ "panel": "#1b1b1f",
+ "radius": 22,
+ "shadow": "0 30px 80px rgba(0,0,0,.5)",
+ "grade": "saturate(.86) contrast(1.06) brightness(.93)",
+ "motion": {
+  "type": "slide",
+  "in": 0.24,
+  "push": 0.03,
+  "wipe": 0.27,
+  "cut": "wipe"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 74,
+  "y": 80,
+  "weight": 600,
+  "color": "#fff",
+  "hitColor": "#ff4b2e",
+  "shadow": "0 4px 24px rgba(0,0,0,.55)",
+  "wordByWord": true
+ }
+}

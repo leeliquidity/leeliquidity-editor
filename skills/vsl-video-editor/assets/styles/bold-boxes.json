@@ -1,0 +1,32 @@
+{
+ "name": "Bold boxes",
+ "look": "Solid colour caption boxes, hard swaps, no camera tricks",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "bg": "#101010",
+ "sceneBg": "#ffffff",
+ "ink": "#111111",
+ "accent": "#1f8fff",
+ "panel": "#f1f5fb",
+ "radius": 18,
+ "shadow": "0 12px 30px rgba(0,0,0,.2)",
+ "grade": "none",
+ "motion": {
+  "type": "fade",
+  "in": 0.06,
+  "push": 0,
+  "wipe": 0.05,
+  "cut": "hard"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 72,
+  "y": 76,
+  "weight": 800,
+  "color": "#fff",
+  "hitColor": "#ffe14d",
+  "shadow": "none",
+  "box": "#1f8fff"
+ }
+}

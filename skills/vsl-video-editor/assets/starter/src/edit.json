@@ -1,0 +1,9 @@
+{
+  "video": "", "width": 1920, "height": 1080, "fps": 30, "duration": 8,
+  "highlight": ["proof"],
+  "shots": [{"from": 0, "zoom": 1.1, "x": 50, "y": 35}],
+  "scenes": [
+    {"type": "big", "from": 0, "to": 3, "why": "says the promise", "big": true, "captions": false, "lines": [{"text": "Say the result first", "at": 0.1}, {"text": "then show proof", "heavy": true, "accent": true, "at": 1.2}]},
+    {"type": "list", "from": 3, "to": 6, "why": "names three things", "hits": [3.3, 4.1, 4.9], "items": [{"text": "One idea", "at": 3.2}, {"text": "One picture", "at": 4.0}, {"text": "On the word", "at": 4.8}]}
+  ]
+}

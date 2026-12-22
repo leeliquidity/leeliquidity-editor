@@ -1,0 +1,33 @@
+{
+ "name": "Clean light",
+ "look": "Off-white paper, dark ink, blue accent, soft cards",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "bg": "#eef0f3",
+ "sceneBg": "#f4f5f7",
+ "ink": "#111418",
+ "accent": "#1f5eff",
+ "panel": "#ffffff",
+ "radius": 30,
+ "shadow": "0 24px 60px rgba(20,30,60,.16)",
+ "grade": "none",
+ "motion": {
+  "type": "rise",
+  "in": 0.3,
+  "push": 0.02,
+  "wipe": 0.3,
+  "cut": "wipe"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 66,
+  "y": 82,
+  "weight": 700,
+  "color": "#111418",
+  "hitColor": "#ffffff",
+  "shadow": "none",
+  "box": "#ffffff",
+  "hitBox": "#1f5eff"
+ }
+}
