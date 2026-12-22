@@ -32,7 +32,7 @@ Five words or fewer. The key words large and bold in the middle, the rest small 
 |---|---|
 | Growth or steady progress | A line drawing upwards |
 | A number | Count up, big, with its source |
-| A comparison | Two bars or two lists |
+| A comparison | Two bars (`bars`) or two lists |
 | "Three things" | Three items, landing on their words. The count must match |
 | A person | Photo card with a name |
 | A website, app or news | The real page: slow scroll, zoom, box, short label |
@@ -61,8 +61,29 @@ Do it lightly, after the cut. A little more contrast and saturation, slightly lo
 ## Sounds
 Keep 10 to 15 approved sounds. Play them once for the person and keep the ones they like. Pop: something appears. Click: something is pressed. Deep soft thud: the heavy word. Whoosh: big moves only. Name the sound for each moment and land it within a tenth of a second. The first pass is usually too busy, so remove a third.
 
+## Explainer and number scenes
+Built into the starter, no After Effects needed. They suit the `explainer` and `numbers` styles and work in any other.
+
+| `type` | For a line that | Fields |
+|---|---|---|
+| `phrase` | turns on one word | `lead`, `key`, `tail`, `mark: true` for the marker stroke |
+| `bars` | compares amounts | `items: [{label, value, at, accent: false}]`, bars always start at zero |
+| `meter` | gives a share | `value`, `of` (100 unless set), `label` |
+| `slider` | goes from one number to another | `start`, `end`, `label`, `min`, `max` |
+
+All take `from`, `to`, `at` (the second the word is said), `title`, `source`, `prefix`, `suffix`, `decimals`. Example over a face:
+```json
+{"type": "bars", "from": 12, "to": 15, "over": true, "side": "left", "title": "TIME PER VIDEO", "suffix": "h", "items": [{"label": "Before", "value": 6, "at": 12.4, "accent": false}, {"label": "Now", "value": 2, "at": 13.5}]}
+```
+- `over` plus `side` keeps the face in view. Tall video puts the card at chest height; check the first still and move it with `bottom`.
+- **One object per line.** Pick the thing a viewer would understand in a second with no sound. If the same graphic would fit any other video, choose again.
+- **Finish on the spoken number.** Set `at` about a second before the number is said (`count` changes the length), so the count lands with the voice.
+- **Real numbers only,** from the script or a source, with `source` filled in. A forecast is labelled as one.
+- Hold for a beat after it lands, then clear it before the next. Two objects at once split the eye.
+- Make it carry on: when the next line builds on the same thing, keep the card and change it, rather than bringing in a new one.
+
 ## The 13 After Effects looks (Wajid's pack, from the person's own zip)
-Limelight: local services. Afterglow: premium, moody. Cutaway: ads with real-world footage. Headliner: launches, events, hiring. Narrator: opinion and teaching. Brandstory: brand stories. Glowgrid: tech explainers with diagrams. Bluehour: serious business ads. Screentime: app how-tos. Neonhud: fast offers. Ghostfill: tips and lists. Datapulse: scripts full of numbers. Showreel: polished reels with constant small payoffs. Without After Effects, build a similar feel here and say that it is not the pack.
+Limelight: local services. Afterglow: premium, moody. Cutaway: ads with real-world footage. Headliner: launches, events, hiring. Narrator: opinion and teaching. Brandstory: brand stories. Glowgrid: tech explainers with diagrams. Bluehour: serious business ads. Screentime: app how-tos. Neonhud: fast offers. Ghostfill: tips and lists. Datapulse: scripts full of numbers. Showreel: polished reels with constant small payoffs. Without After Effects, use the `explainer` and `numbers` styles above for teaching and number videos, or build a similar feel here, and say that it is not the pack.
 
 ## Two limits on every look
 - **Flashing:** nothing flashes more than three times in one second. One quick flash on a hit is fine; a strobe is not.

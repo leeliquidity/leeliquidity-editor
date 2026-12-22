@@ -1,0 +1,35 @@
+{
+ "name": "Numbers",
+ "look": "Deep ink blue, see-through cards over the footage, mint numbers that count on the spoken word",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "leadFont": "'Instrument Serif',Georgia,serif",
+ "bg": "#07111f",
+ "sceneBg": "#0a1728",
+ "ink": "#f3f8ff",
+ "accent": "#3fe0a5",
+ "marker": "#167a5a",
+ "panel": "rgba(14,30,52,.86)",
+ "track": "rgba(243,248,255,.16)",
+ "radius": 34,
+ "shadow": "0 26px 70px rgba(0,0,0,.45), inset 0 0 0 1.5px rgba(243,248,255,.14)",
+ "grade": "contrast(1.05) brightness(.9)",
+ "motion": {
+  "type": "rise",
+  "in": 0.3,
+  "push": 0.035,
+  "wipe": 0.28,
+  "cut": "wipe"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 70,
+  "y": 80,
+  "weight": 700,
+  "color": "#fff",
+  "hitColor": "#3fe0a5",
+  "shadow": "0 4px 24px rgba(0,0,0,.6)",
+  "wordByWord": true
+ }
+}

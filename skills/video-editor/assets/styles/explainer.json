@@ -1,0 +1,37 @@
+{
+ "name": "Explainer",
+ "look": "Warm paper, dark ink, slanted serif lead into one heavy word, amber marker, light cards with simple charts",
+ "font": "'Inter','Helvetica Neue',Arial,sans-serif",
+ "fontFile": "",
+ "leadFont": "'Instrument Serif',Georgia,serif",
+ "bg": "#efece4",
+ "sceneBg": "#efece4",
+ "ink": "#1c1a17",
+ "accent": "#d9480f",
+ "marker": "#ffc83d",
+ "panel": "#fffdf8",
+ "track": "#e4dfd3",
+ "radius": 26,
+ "shadow": "0 22px 54px rgba(60,45,20,.20)",
+ "grade": "contrast(1.03)",
+ "motion": {
+  "type": "slide",
+  "in": 0.34,
+  "push": 0.03,
+  "wipe": 0.3,
+  "cut": "wipe"
+ },
+ "captions": {
+  "show": true,
+  "words": 3,
+  "size": 62,
+  "y": 82,
+  "weight": 700,
+  "color": "#1c1a17",
+  "hitColor": "#1c1a17",
+  "shadow": "none",
+  "box": "#fffdf8",
+  "hitBox": "#ffc83d",
+  "wordByWord": true
+ }
+}

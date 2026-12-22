@@ -55,6 +55,8 @@ Copy the nearest file from `assets/styles/` and change it.
 | `bold-boxes` | Creator tutorial, solid caption boxes, hard swaps |
 | `kinetic` | High energy, big capitals that slam in |
 | `documentary` | Story, serif titles, slow fades |
+| `explainer` | Teaching and opinion: warm paper, slanted serif lead into one heavy word, amber marker, light chart cards |
+| `numbers` | Results, growth and data: deep blue, see-through cards over the footage, mint numbers that count on the word |
 
 `motion.in` is seconds for something to arrive, `motion.push` is how far the camera creeps, `motion.type` is slide, rise, slam or fade, `motion.cut` is wipe or hard, `captions.words` is words at a time, `captions.y` is height in percent. A font file goes in `public/` with its name in `fontFile`.
 

@@ -89,7 +89,7 @@ python3 SKILL/scripts/watch.py LINK_OR_FILE --out PROJECT/study/NAME
 ```
 It makes frame sheets, before-and-after pictures of every cut, the words with times and the pace. Open the sheets. If the link refuses, ask for the file; never describe a video you could not watch.
 
-Then read `references/copy-a-style.md`. Every reference becomes a style card and a `style.json`. The edit and the style are separate files, so one edit can be shown in several styles. For a person who has no reference, show stills of the five starter styles in `assets/styles/` on their own words and let them pick.
+Then read `references/copy-a-style.md`. Every reference becomes a style card and a `style.json`. The edit and the style are separate files, so one edit can be shown in several styles. For a person who has no reference, show stills of the seven starter styles in `assets/styles/` on their own words and let them pick.
 
 Copy how it is edited: pace, type, motion, layout, colour. Do not copy the creator's footage, art, words, logo or face.
 
@@ -124,7 +124,7 @@ python3 SKILL/scripts/mix.py VOICE_OR_VIDEO --edit PROJECT/src/edit.json --out m
 python3 SKILL/scripts/render.py PROJECT --from 0 --to 12 --out test-v1.mp4
 python3 SKILL/scripts/render.py PROJECT --audio mix.wav --out NAME-v1.mp4
 ```
-Show the short test first; for a video under about 20 seconds, stills are test enough. The starter has big words, counters, lists, screenshots and clips. Lines that carry the pitch deserve their own drawn scene: add a component to `src/index.jsx`. Never overwrite a source file or an earlier version.
+Show the short test first; for a video under about 20 seconds, stills are test enough. The starter has big words, counters, lists, screenshots, clips, and explainer scenes (key phrase, bars, ring meter, slider; fields in `references/looks.md`). Lines that carry the pitch deserve their own drawn scene: add a component to `src/index.jsx`. Never overwrite a source file or an earlier version.
 
 ## Step 8. Check before showing
 ```

@@ -7,6 +7,7 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - Copies the editing styles you send, a whole batch at once, saves each by name, and mixes them
 - Long-form VSLs, YouTube, courses, Reels, Shorts, TikToks, ads, podcast clips and faceless videos
 - Captions, counters, charts, screenshots, music, sound effects and blurring of private details
+- Seven ready-made styles, including an explainer look and a numbers look with charts, meters and sliders built in
 - Videos without recording, with ElevenLabs and HeyGen
 - A review page where you type notes on each scene
 - A guided first-time setup, and a tip to switch to voice so you can talk through changes
