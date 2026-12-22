@@ -8,6 +8,7 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - Long-form VSLs, YouTube, courses, Reels, Shorts, TikToks, ads, podcast clips and faceless videos
 - Captions, counters, charts, screenshots, music, sound effects and blurring of private details
 - Avatar reels from one green-screen photo: script table, clip prompt, green removal that keeps the real shadow, giant keywords, sounds and checks
+- **Recreate any video style** (`recreate-video`): send up to 5 links and your own story. It studies every frame, writes the shot list, then rebuilds one shot at a time and compares it side by side with the original
 - Nine ready-made styles, including an explainer look, a numbers look with charts, meters and sliders, and Modern Vox: a paper board with cut-outs and charts above the speaker
 - Videos without recording, with ElevenLabs and HeyGen
 - A review page where you type notes on each scene
@@ -22,6 +23,8 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 
 **Claude app:** download [`video-editor.skill`](https://github.com/leeliquidity/leeliquidity-editor/raw/main/video-editor.skill) and upload it where you manage skills in Claude's settings.
 
+To recreate video styles too, do the same with [`recreate-video.skill`](https://github.com/leeliquidity/leeliquidity-editor/raw/main/recreate-video.skill). The Claude Code install below includes both.
+
 **Claude Code:** run these one at a time.
 ```bash
 claude plugin marketplace add leeliquidity/leeliquidity-editor
@@ -30,7 +33,7 @@ claude plugin marketplace add leeliquidity/leeliquidity-editor
 claude plugin install video-editor@leeliquidity-editor
 ```
 
-Start a new chat and say **"edit my video"**. It walks you through the rest.
+Start a new chat and say **"edit my video"**. It walks you through the rest. For a style: **"Recreate this style: [links]. My story is [story]. The object is [object]."**
 
 ## What you need
 - **Free:** Node.js, FFmpeg, Python and Git. The skill checks what is missing and gives you the command for your computer.
