@@ -76,7 +76,7 @@ Two more posts were sent but were already removed or private: DcLf0V_sO6A, DcpLu
 |---|---|---|
 | Wajid Claude Reel Skills (afterglow, bluehour, brandstory, cutaway, datapulse, ghostfill, glowgrid, headliner, limelight, narrator, neonhud, screentime, showreel) | 13 looks for After Effects | Came as a zip with no licence, so it is not copied here. If the person has the zip: `install_skills.py --pack FILE.zip`. The starter's `explainer` and `numbers` styles are this skill's own work for the same kinds of video, with none of the pack's files |
 | ConformLabs/surehand-mcp | Lets Claude drive After Effects, MIT | Desktop app the person installs; needed only for the Wajid pack |
-| https://github.com/OpenMontageInc/OpenMontage | Full AI video studio | AGPL licence: fine to run yourself, check it before building on it |
+| https://github.com/OpenMontageInc/OpenMontage | Full AI video studio | AGPL licence, so it stays a separate program and none of its code is here. Setup in `video-tools.md` |
 | https://github.com/lemomo-ai/lemo-opuscar | 99 animated styles | Mixed licence, docs non-commercial, demo media excluded |
 | https://github.com/zhouxiaoka/autoclip | Long video to clips app | A separate app, MIT |
 | https://github.com/nexu-io/openmotion | Motion graphics app | A separate app, Apache-2.0 |

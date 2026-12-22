@@ -38,7 +38,7 @@ python3 SKILL/scripts/doctor.py
 ```
 Memory lists what earlier jobs taught. Follow it, and mention a remembered preference in one line so the person can correct it. If the name is unknown, run `start` without it, then again after they tell you.
 
-A first-time client gets setup right after the tour, as `references/welcome.md` describes: say what each thing is for, ask before installing, never pipe a web script into the shell, and offer the companion skills, starting with the groups the job needs. If they say "later", or this session cannot install, go on with the interview and return to setup when a step needs it. Setup never traps anyone.
+A first-time client gets setup right after the tour, as `references/welcome.md` describes: say what each thing is for, ask before installing, never pipe a web script into the shell, and offer the companion skills, starting with the groups the job needs, plus the five video tools (`scripts/install_video_tools.py`, `references/video-tools.md`). If they say "later", or this session cannot install, go on with the interview and return to setup when a step needs it. Setup never traps anyone.
 
 **When a job needs something no installed skill covers**, look first in `references/skills.md`, then use the `find-skills` skill (group `finder`) to search for one. Show the person what you found, who made it and how many people use it, read its SKILL.md before trusting it, and install only on their yes.
 
@@ -173,4 +173,5 @@ About twice a week, or when they say "improve my system", look wider: `reference
 | `references/memory.md` | Moving memory, or using Obsidian |
 | `references/self-improve.md` | "Improve my system", or the twice-weekly review |
 | `references/skills.md` | Choosing a companion skill, or finding a new one |
+| `references/video-tools.md` | Ghost Editor, FFmpeg Skill, Higgsfield Editorial Motion Graphics, Claude Shorts or OpenMontage: which one, setup, what to say |
 | `references/resources.md` | Every link, repo and creator behind this skill |

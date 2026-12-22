@@ -1,7 +1,7 @@
 # Companion skills
 
 Pick the one or two that fit the job; they overlap. Read a skill's own SKILL.md before using it. If two disagree, the person's wishes win, then this skill.
-Install a group with `install_skills.py --groups NAME`. Repo, tested commit and licence for each: `scripts/skills.json`.
+Install a group with `install_skills.py --groups NAME`. Repo, tested commit and licence for each: `scripts/skills.json`. Setup and example prompts for Ghost Editor, FFmpeg Skill, Claude Shorts, Higgsfield and OpenMontage: `video-tools.md`.
 
 ## Which one for what
 | Job | Reach for |
@@ -27,6 +27,8 @@ Install a group with `install_skills.py --groups NAME`. Repo, tested commit and 
 | Prompt for an AI video model | `video-prompting`, `fal-prompting`, `smixs__video` |
 | Plan an AI film shot by shot | `storyboard-previsualization`, `cinematic-director`, `shortfilm-prompt` |
 | YouTube script, chapters, title, retention | `yt-script`, `long-form-youtube`, `yt-chapters`, `yt-package`, `yt-retention` |
+| Loudness, reframe, captions from an SRT, export | `ffmpeg-skill` |
+| Faceless editorial motion graphics | Higgsfield connector, uses credits, `video-tools.md` |
 | Podcast or long video into clips | `shorts`, `clipify` |
 | Ad and UGC scripts | `coreyhaines31__ad-creative`, `ugc-scriptwriter` |
 | After Effects reel looks | the Wajid pack, installed from the person's own zip |
@@ -60,6 +62,11 @@ Avatars, presenter videos, translation.
 Voice, music, sound effects, clean-up, dubbing. Uses paid credits.
 
 `elevenlabs__text-to-speech`, `elevenlabs__sound-effects`, `elevenlabs__music`, `elevenlabs__voice-isolator`, `elevenlabs__voice-changer`, `elevenlabs__speech-to-text`, `elevenlabs__dubbing`
+
+## higgsfield (9)
+Pictures, clips, thumbnails, product shots and more through the person's Higgsfield account. Uses paid credits, so quote each item and wait for a yes. Install the command line tool with npm first (`video-tools.md`).
+
+`higgsfield-generate`, `higgsfield-faceless-video`, `higgsfield-video-explainer`, `higgsfield-youtube-thumbnail`, `higgsfield-soul-id`, `higgsfield-product-photoshoot`, `higgsfield-marketplace-cards`, `higgsfield-brandkit`, `higgsfield-websites`
 
 ## copy (8)
 Scripts, sales copy, sounding human, page design.
