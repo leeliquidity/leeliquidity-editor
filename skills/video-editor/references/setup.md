@@ -57,7 +57,11 @@ python3 SKILL/scripts/install_skills.py --groups core,style-copy,brain,finder
 Everything at once is `--groups all`.
 They come from their original public repos at the version that was tested. Existing skills are never replaced. Then start a new session. Installing everything adds over 160 skills to Claude's list, which uses some of its attention in every chat, so suggest `all` only to people who make a lot of video.
 
-**Higgsfield, Claude Shorts and OpenMontage** need a little more than a copy: see `video-tools.md`. The `higgsfield` group is for people with a Higgsfield account.
+**The five video tools** (Ghost Editor, FFmpeg Skill, Claude Shorts, Higgsfield, OpenMontage) have their own one-step setup. Offer it here as part of the normal setup, say what it adds, and run it on their yes. Details and what to say for each: `video-tools.md`.
+```bash
+python3 SKILL/scripts/install_video_tools.py
+```
+On a small or full disk, use `--only skills,shorts`. Higgsfield only does something for people with an account there.
 
 **The skill finder** (`find-skills`, in the `finder` group) searches the public skill directory when a job needs something not on this list. It uses `npx skills`, which needs Node.js and sends anonymous usage data unless `DISABLE_TELEMETRY=1` is set, so run it as `DISABLE_TELEMETRY=1 npx skills find WORDS`. Skills it finds are not ones this skill has tested: read the SKILL.md, check who made it, and install only with the person's yes. Never add `-y` or `-g`.
 

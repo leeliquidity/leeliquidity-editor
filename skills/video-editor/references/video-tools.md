@@ -12,6 +12,12 @@ Read this when a job fits one of the five below, or when someone asks for "the f
 
 The three gates in `SKILL.md` still apply to all of them: cost first, storyboard and short test before a full render, consent for faces and voices. This skill's own cut, captions and checks stay the default; reach for these when they do the job better.
 
+## Set up all five in one go
+```bash
+python3 SKILL/scripts/install_video_tools.py
+```
+Run it with `--check` first to see what is missing. Before the full run, tell the person what it adds: the skills, a private Python folder for Claude Shorts, the Higgsfield command line tool, and OpenMontage in `~/video-tools/OpenMontage` (about 1.1 GB). It takes a few minutes, needs no keys and spends nothing. `--only skills,shorts` does part of it. It never replaces what is there, so it is safe to run again after a problem. OpenMontage needs `make`, which most Windows computers do not have; there, skip it. The sections below are for doing it by hand or fixing a problem.
+
 ## Install the free three
 ```bash
 python3 SKILL/scripts/install_skills.py --names ghost-editor,ffmpeg-skill,shorts

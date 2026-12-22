@@ -13,7 +13,7 @@ A whole edit team inside Claude. It watches your reference videos frame by frame
 - A guided first-time setup, and a tip to switch to voice so you can talk through changes
 - Asks which platform each video is for and sets the safeguards: size, safe areas, length, music and export settings, plus a check for phone-footage faults
 - A guide to AI-generated video: which tool, prompts, order of work, cost
-- Knows when to reach for Ghost Editor, FFmpeg Skill, Claude Shorts, OpenMontage and Higgsfield, with setup and an example prompt for each
+- Knows when to reach for Ghost Editor, FFmpeg Skill, Claude Shorts, OpenMontage and Higgsfield, and sets up all five in one step
 - A skill finder that looks for a new skill when a job needs one
 - Works with other agents for research and a second opinion, and gets smarter after every round of feedback
 
