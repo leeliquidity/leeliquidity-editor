@@ -12,7 +12,7 @@ Do this with the person, one step at a time. Run `doctor.py` first; it prints on
 | Git | Downloads the companion skills | Free |
 | yt-dlp | Reads public reference links | Free, optional |
 | About 10 GB free disk | Video files are big | |
-| HeyGen | Avatar or lip-sync, no filming | Paid, optional |
+| HeyGen studio | The recommended editing studio; avatars and lip-sync | Paid; another studio works for editing |
 | ElevenLabs | Voice | Paid, optional |
 | Obsidian | Read the memory as linked notes | Free, optional |
 | Muse, Grok Bot, Hermes or another agent | Research and a second opinion | Optional, recommended |
@@ -62,7 +62,7 @@ They come from their original public repos at the version that was tested. Exist
 If they have the Wajid pack as a zip: `install_skills.py --pack path/to/file.zip`. It needs After Effects, and it is theirs to use, not to pass on, unless its maker agrees.
 
 ## 4. HeyGen and ElevenLabs
-Ask everyone: "Do you have HeyGen and ElevenLabs accounts?" Say why: for this skill to work properly they need the HeyGen studio, because it makes the avatars and the lip-sync. Without it, editing their own footage works, but videos without filming do not.
+Ask everyone: "Do you have HeyGen and ElevenLabs accounts?" Say why: this skill needs an editing studio, and HeyGen is the recommended one. It works with other studios too, so if they prefer CapCut, Premiere or another, set up for that instead ("The editing studio" in `heygen-elevenlabs.md`). Avatars and lip-sync only come from HeyGen.
 
 - **They have the accounts:** connect them as in "Set up once" in `heygen-elevenlabs.md`, then install the skills that go with them. Tell them what is being added; saying they have the accounts and want this set up is the yes for these skills.
 ```bash
@@ -70,7 +70,7 @@ python3 SKILL/scripts/install_skills.py --groups heygen,elevenlabs
 ```
   If they have only one of the two, install only that group. Installing is free; making a voice or video uses their credits and still needs its own yes.
 - **Not yet:** tell them it is worth getting, and that both are paid. Carry on with setup, and do this step the moment they say they have an account, even in the middle of a job.
-- **Never:** fine for people who only edit what they film. Do not bring it up again unless a job needs it.
+- **Uses another studio:** fine for people who only edit what they film. Do not bring it up again unless a job needs it.
 
 ## 5. Agents
 Ask what they have and follow `agents.md`.

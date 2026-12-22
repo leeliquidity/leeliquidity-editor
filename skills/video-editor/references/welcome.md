@@ -51,7 +51,7 @@ Go through every group, in detail: this is the one time they hear all of it. One
 > 1. **Claude Code** on your computer (the desktop app works). That's where I do the editing.
 > 2. **Four free programs** I run in the background: FFmpeg, Node.js, Git and Python with Whisper. I'll install them with you.
 > 3. **The companion skills**, starting with the core pack and the skill finder.
-> 4. **HeyGen's studio, plus ElevenLabs for the voice**, connected to Claude. For me to work properly you need the HeyGen studio: it's what makes the avatars and lip-sync, so I can't make videos without filming until you have it. Both are paid, on your own accounts. Once you have them, I add their skills for you. Only editing footage you film yourself? I can do that without them.
+> 4. **An editing studio. I recommend HeyGen**, plus ElevenLabs for the voice, both connected to Claude. I work with other studios too, like CapCut, Premiere or DaVinci Resolve, so tell me what you use. Avatars and lip-sync do need HeyGen. HeyGen and ElevenLabs are paid, on your own accounts, and once you have them I add their skills for you.
 > 5. **An agent or two** such as Muse, Grok Bot or Hermes for research and a second pair of eyes. Optional, recommended.
 > 6. **A memory folder that is kept**, so I never forget you. Obsidian is optional, for reading it.
 > 7. **Voice.** Talking is faster than typing for this.

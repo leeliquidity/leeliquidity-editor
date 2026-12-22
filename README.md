@@ -32,7 +32,7 @@ Start a new chat and say **"edit my video"**. It walks you through the rest.
 
 ## What you need
 - **Free:** Node.js, FFmpeg, Python and Git. The skill checks what is missing and gives you the command for your computer.
-- **For it to work properly: the HeyGen studio**, plus ElevenLabs for the voice. They make the avatars, lip-sync and voices for videos without recording. Both are paid, on your own accounts. Once you have them, the skill adds their companion skills for you, and it always shows the cost and waits for your yes before using credits. Editing footage you filmed works without them.
+- **An editing studio: HeyGen is recommended**, plus ElevenLabs for the voice. It works with other studios too (CapCut, Premiere, DaVinci Resolve, Final Cut, Descript, After Effects) and has a free one built in. Avatars and lip-sync need HeyGen. HeyGen and ElevenLabs are paid, on your own accounts. Once you have them, the skill adds their companion skills for you, and it always shows the cost and waits for your yes before using credits.
 - Rendering needs Claude Code. The normal chat can do the interview, plan and prompts.
 
 ## Good to know

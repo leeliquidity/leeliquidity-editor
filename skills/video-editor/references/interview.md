@@ -9,7 +9,7 @@ Ask in rounds, never one giant form. Number the questions, give your recommended
 > 1. What are we making: long-form VSL, long-form YouTube or course, short-form (Reels, Shorts, TikTok), an ad, podcast clips, or something else?
 > 2. Which platform is it for: Instagram, TikTok, YouTube, Facebook, a sales page, email, or a few of them? Is it a normal post or a paid ad? I'll set the safeguards for it.
 > 3. Do you have footage, or should we make it without you recording?
-> 4. Which of these do you already have: HeyGen, ElevenLabs, After Effects, CapCut or Premiere? I'll tell you which you really need. For avatars and lip-sync to work properly you need the HeyGen studio.
+> 4. Which editing studio do you use? I recommend HeyGen, but I work with others too: CapCut, Premiere, DaVinci Resolve, Final Cut, Descript, After Effects. And do you have ElevenLabs for voices?
 > 5. Do you use any AI agents: Muse, Grok Bot, Hermes, Codex, OpenClaw? I recommend it. They can research and check while I edit. Claude alone works too.
 > 6. Send me the editing styles you use now or wish you had, a whole bunch if you like. Links or files. Which is the main one, and what do you love in each? I'll copy the style and save it, so you can ask for it by name next time.
 > 7. Send me any footage, B-roll, screenshots, photos, logos or music you want in this one. Rough phone clips are fine. Nothing to send? Say so and I'll list what I need.
@@ -20,7 +20,7 @@ If they only sent a script or a file, still ask 1, 2, 6, 7 and 8 before editing.
 **The platform is asked before every video**, including for returning clients and small jobs, because the last one may have gone somewhere else. Once they answer, turn on that platform's safeguards (`platforms.md`, "Safeguards by platform") and tell them in one or two lines what you set. Several platforms: use the strictest of each, and export one version per shape. "Not sure yet": use the box that clears all three apps and ask again before export.
 
 **When they don't want to record**, use this instead:
-> ElevenLabs makes the voice, HeyGen makes the face, and I do the edit. For this to work properly you need the HeyGen studio. Both are paid, so I'll show you the exact cost and wait for your yes before using any credits. Quick questions, a voice message is fine:
+> ElevenLabs makes the voice, HeyGen makes the face, and I do the edit. For avatars and lip-sync you need the HeyGen studio. Both are paid, so I'll show you the exact cost and wait for your yes before using any credits. Quick questions, a voice message is fine:
 > 1. Is this one long-form VSL, or do you want short clips for Reels and TikTok too? Which platform is it for (Instagram, TikTok, YouTube, a sales page), and is it a post or a paid ad?
 > 2. Whose face and voice: yours, someone who has agreed, or no face at all?
 > 3. Any old video of you talking to camera, even a call? Real footage with new words looks the most natural.
